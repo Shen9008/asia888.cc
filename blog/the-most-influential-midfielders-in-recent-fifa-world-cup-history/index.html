@@ -105,7 +105,131 @@
 </head>
 
 <body data-page="blog" data-blog-slug="the-most-influential-midfielders-in-recent-fifa-world-cup-history" data-related-slugs="how-team-form-influences-fifa-world-cup-match-predictions,front-running-the-bookmaker-enhancing-your-betting-strategy,the-defensive-premium-understanding-clean-sheet-probabilities">
-  <div id="partial-header"></div>
+  <!--ssr:partial-header-->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="/" class="header__logo" title="Asia888 — Home" aria-label="Asia888 home">
+                <img src="/assets/icons/logo.png" alt="Asia888" width="140" height="40" decoding="async">
+            </a>
+            <div class="header__toolbar">
+                <nav class="header__nav" aria-label="Main navigation">
+                    <a href="/#games">Games</a>
+                    <a href="/slots">Slots</a>
+                    <a href="/live-casino">Live Casino</a>
+                    <a href="/sports">Sports</a>
+                    <a href="/promotions">Promotions</a>
+                    <a href="/blog/">Blog</a>
+                    <a href="/faq">FAQ</a>
+                    <a href="/about">About</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="#" class="btn btn--outline header__login" style="display: none;">Login</a>
+                    <button type="button" class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu__surface">
+        <div class="mobile-menu__head">
+            <div class="mobile-menu__head-text">
+                <span class="mobile-menu__eyebrow">Navigate</span>
+                <span class="mobile-menu__title">Asia888</span>
+            </div>
+            <button type="button" class="mobile-menu__close" aria-label="Close menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+        <p class="mobile-menu__lede">Slots, live tables, sports — one wallet.</p>
+        <ul class="mobile-menu__list">
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Home</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/#games">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Games</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/slots">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v2M12 15v2M7 12h2M15 12h2"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Slots</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/live-casino">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M7 15h.01M12 15h.01"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Live Casino</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/sports">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 015 15M12 2a15 15 0 00-5 15"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Sports</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/promotions">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Promotions</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/blog/">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Blog</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/faq">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">FAQ</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/about">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">About</span>
+                </a>
+            </li>
+        </ul>
+        <div class="mobile-menu__footer">
+            <a href="#" class="btn btn--primary btn--glow mobile-menu__login">Login</a>
+        </div>
+    </div>
+</nav>
+<!--/ssr:partial-header-->
 
   <main id="main-content">
     <section class="section section--affiliate section--tight" data-animate aria-label="Open Asia888">
@@ -199,6 +323,7 @@
             
 
             <h2 id="impact-of-midfielders">Impact of Midfielders on the Game</h2><p>Midfielders are often considered the heartbeat of a football team, orchestrating play and linking defense to attack. Their significance in World Cup tournaments cannot be overstated; they control the pace and flow of matches, providing both defensive stability and attacking creativity. Historically, standout midfielders have the ability to change the outcome of matches with pivotal plays, be it through skilled passing or timely interceptions.</p><p>Moreover, midfielders are tasked with covering vast amounts of ground. They need to be physically fit, tactically astute, and technically gifted. This positions them as key players who not only contribute to goal scoring but also to defensive efforts. As the game evolves, the role of midfielders expands, with many players taking on dual responsibilities that influence both ends of the pitch.</p><p>In the contemporary era, a midfielder who can seamlessly shift between defensive duties and creative gameplay stands out. The physical demands of the modern game require midfielders to maintain high levels of fitness while also showcasing exceptional decision-making skills under pressure. Analyzing their contributions through stats like distance covered, successful passes, and tackles won helps in understanding their overall influence on team success during World Cups.</p><h2 id="legendary-midfielders">Legendary Midfielders from Past Tournaments</h2><p>Throughout World Cup history, several midfielders have left an indelible mark on the tournament. Players like Diego Maradona in 1986 and Zinedine Zidane in 1998 showcased incredible talent and football intelligence when it mattered the most. Maradona’s ability to dribble past defenders and his eye for goal created legendary moments, while Zidane’s epic headers and skillful play guided France to their first World Cup title.</p><p>Additionally, other notable midfielders like Johan Cruyff in the 1970s and Michel Platini in the 1980s also showcased the vital role midfielders play in tournaments. Cruyff introduced the world to 'Total Football,' where every player could interchange positions fluidly, and his creativity set new standards for attacking play. Platini, renowned for his playmaking abilities and scoring prowess, remains one of the highest-scoring midfielders in World Cup history.</p><p>Andrea Pirlo and Xavi Hernández emerged in the 2000s, revolutionizing how midfielders operated. Pirlo’s vision and passing precision were unmatched, serving as the conductor for Italy’s midfield during their victorious 2006 campaign. Xavi’s positional awareness and control made him crucial in Spain’s dominance, culminating in their victorious 2010 campaign. Their ability to dictate the tempo of matches and influence outcomes solidified their legacies as among the best World Cup midfielders ever.</p><h2 id="recent-midfielders">Recent Midfielders That Shined</h2><p>In the past few World Cups, new talents have exploded onto the scene, proving themselves among the best World Cup midfielders. Luka Modrić captured the world’s attention during the 2018 tournament, leading Croatia to their first-ever World Cup final. His ability to read the game, coupled with his impressive stamina, allowed him to influence matches through both defensive work and attacking play. Modrić’s performances throughout the tournament earned him the Golden Ball as the best player, a testament to his impact.</p><p>Kevin De Bruyne has also made a significant impact in recent tournaments. Known for his vision, long-range shooting, and ability to deliver key passes, De Bruyne’s contributions were crucial as Belgium established themselves as one of the top teams globally. His performance in the recent 2022 World Cup showed his importance, often making decisive plays that shifted the game in Belgium's favor. He perfectly embodies the modern attacking midfielder, bringing creativity and dynamism to his side.</p><p>Similarly, N'Golo Kanté's relentless energy and tactical discipline have redefined the role of a defensive midfielder. His ability to break up opposition play and initiate counter-attacks has been vital to France’s successful title defense following their triumph in 2018. Kanté represents the modern midfielder's dual role: being defensively sound while also providing attacking support. His contributions often go underappreciated, yet they are crucial to the team's foundation.</p><h3 id="emerging-talents">Emerging Talents</h3><p>The recent rise of emerging talents adds an exciting layer to midfield dynamics. Young stars like Jude Bellingham and Pedri have begun to make waves, showcasing their potential on the world stage. Bellingham, with his mature play despite his young age, displayed composure and skill during crucial moments in his early international career. His performances during the 2022 World Cup hinted at a bright future.</p><p>Similarly, Pedri’s technical skills and ability to read the game suggest he could soon be among the midfield elite. Their presence not only revitalizes teams but also indicates the future direction of midfield play, blending creativity, technical ability, and game intelligence that the best World Cup midfielders will need to possess.</p><h2 id="tactical-evolution">Tactical Evolution of Midfield Play</h2><p>The roles and responsibilities of midfielders have evolved dramatically over the years. The shift from traditional formations to more fluid attacking setups has transformed how midfielders operate on the field over the decades. In earlier World Cups, the focus was often on a robust defensive approach, commonly using a five-man midfield to clog up the space. However, recent tournaments have seen midfielders taking on more offensive duties, controlling possession and creating chances.</p><p>The introduction of formations such as 4-3-3 and 4-2-3-1 has necessitated a different skillset for midfielders. While defensive midfielders are still essential, many modern systems require central midfielders to have high technical experiences, such as dribbling through opposition defenses while offering support to forwards. Today's midfielders must master the skills of pressing, rapid ball recovery, and positional play during transitions.</p><h3 id="pressing-gaming">The Rise of Pressing Football</h3><p>One of the most significant tactical trends in contemporary football is the widespread adoption of high pressing. This style of play requires midfielders to be incredibly fit and work intensively to win back possession. Players like Kanté exemplify how effective a pressing midfield can be, forcing opponents into mistakes and initiating quick attacking plays. This tactical evolution illustrates how the best World Cup midfielders today are often also proficient in defensive work, capable of playing as both attackers and defenders within seconds.</p><h2 id="key-stats-and-achievements">Key Stats and Achievements</h2><p>Statistics highlight the crucial impact that top midfielders have on World Cup matches. Metrics such as successful passes, tackles won, and distance covered provide insights into their contributions. For example, during the 2014 World Cup, Javier Mascherano was praised for his defensive capabilities, making numerous tackles and interceptions that helped Argentina reach the final. His ability to break down opposition plays demonstrated the pivotal defensive role a midfielder can have in vital matches.</p><p>Moreover, playmakers like Modrić and De Bruyne frequently rank highly in goals and assists recorded, underscoring their role as facilitators of attacking play. Their involvement in key moments often determines the outcomes of matches, demonstrating why the best World Cup midfielders are revered in the footballing community. Analyzing these stats allows fans to appreciate the nuanced roles that these athletes play on the grandest stage of them all.</p><p>In many World Cups, midfielders who excel in both attacking and defensive stats tend to lead their teams to better performances. Traditional metrics can sometimes fail to capture the full story, leading to increased appreciation for advanced stats like expected goals (xG) and progressive passes, which highlight the overall impact a midfielder has across the tournament.</p><h2 id="future-of-midfielders">The Future of Midfielders in FIFA</h2><p>As football continues to evolve, so too do the requirements of midfield positions. Upcoming tournaments will likely see a blend of established stars and emerging talents showcasing their skills on the international stage. The next generation of midfielders is expected to be more versatile, equipped to handle multiple roles within a system.</p><p>Moreover, the increasing reliance on data analytics in football will influence how scouts, coaches, and players understand the attributes required for the best World Cup midfielders. Identifying players with the potential for strengths like ball retention, spatial awareness, and physicality will remain pivotal, but the inclusion of mental attributes such as resilience and decision-making will be equally important.</p><p>This evolution indicates that the role of midfielders will only grow in complexity and significance in future World Cups. With technological advancements in training and match analysis, midfielders who can adapt to various tactical systems and excel both defensively and offensively will likely become the new standard for success in international football.</p>
+<p class="article-see-also"><strong>See also on this guide:</strong> <a href="/blog/how-team-form-influences-fifa-world-cup-match-predictions/" title="How Team Form Influences FIFA">How Team Form Influences FIFA</a> World Cup Match Predictions,<a href="/blog/front-running-the-bookmaker-enhancing-your-betting-strategy/" title="Front-Running the Bookmaker: Enhancing Your">Front-Running the Bookmaker: Enhancing Your</a> Betting Strategy,<a href="/blog/the-defensive-premium-understanding-clean-sheet-probabilities/" title="The Defensive Premium: Understanding Clean">The Defensive Premium: Understanding Clean</a> Sheet Probabilities.</p>
           </div>
 
           <section class="section section--tight blog-inline-cta">
@@ -235,9 +360,9 @@
                   </div>
                   <p class="blog-inline-cta__accent-label">All in one place</p>
                   <ul class="blog-inline-cta__accent-tags">
-                    <li><span class="blog-inline-cta__accent-chip">Slots</span></li>
-                    <li><span class="blog-inline-cta__accent-chip">Live casino</span></li>
-                    <li><span class="blog-inline-cta__accent-chip">Sports</span></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/slots">Slots</a></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/live-casino">Live casino</a></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/sports">Sports</a></li>
                   </ul>
                   <p class="blog-inline-cta__accent-foot">From <strong>RM20</strong> top-ups</p>
                 </div>
@@ -245,10 +370,29 @@
             </div>
           </section>
 
+          <!-- site-graph -->
+          <section class="site-graph" aria-label="Asia888 guides and editorial trust">
+            <h2 class="site-graph__title">Explore Asia888 on this site</h2>
+            <ul class="site-graph__list">
+              <li><a href="/slots">Slots &amp; jackpots</a></li>
+              <li><a href="/live-casino">Live casino tables</a></li>
+              <li><a href="/sports">Sports &amp; esports betting</a></li>
+              <li><a href="/promotions">Bonuses &amp; promotions</a></li>
+              <li><a href="/faq">FAQ — login, FPX &amp; withdrawals</a></li>
+              <li><a href="/blog/">Blog guides</a></li>
+              <li><a href="/about">About &amp; affiliate disclosure</a></li>
+              <li><a href="/author/leonard-du">Reviewer — Leonard Du</a></li>
+            </ul>
+            <p class="site-graph__sources">Independent context: <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs</a> · <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA</a> · <a href="https://www.gamblingtherapy.org/en" target="_blank" rel="noopener noreferrer">Gambling Therapy</a></p>
+          </section>
+
           <section class="article-related blog-related" id="related-posts" aria-label="Related posts">
             <h2 class="section__title blog-related__title">Related posts</h2>
-            <p class="blog-related-placeholder">Loading related posts…</p>
-            <ul class="blog-related-list" hidden></ul>
+            <ul class="blog-related-list">
+              <li><a class="blog-related-link" href="/blog/how-team-form-influences-fifa-world-cup-match-predictions/"><strong>How Team Form Influences FIFA World Cup Match Predictions</strong><span class="blog-related-link__ex">Explore how team performance and form impact FIFA World Cup predictions, including statistical analysis and key factors influencing match ou…</span></a></li>
+              <li><a class="blog-related-link" href="/blog/front-running-the-bookmaker-enhancing-your-betting-strategy/"><strong>Front-Running the Bookmaker: Enhancing Your Betting Strategy</strong><span class="blog-related-link__ex">Explore how to identify inefficiencies in the World Cup futures market to maximize betting value and enhance your betting strategy.</span></a></li>
+              <li><a class="blog-related-link" href="/blog/the-defensive-premium-understanding-clean-sheet-probabilities/"><strong>The Defensive Premium: Understanding Clean Sheet Probabilities</strong><span class="blog-related-link__ex">Explore detailed analysis and quantification of clean sheet probabilities in short tournaments, enhancing your betting strategy.</span></a></li>
+            </ul>
           </section>
         </div>
 
@@ -256,7 +400,9 @@
           <div class="feature-card blog-sidebar-card">
             <h3 class="blog-sidebar__heading">Recent posts</h3>
             <ul class="blog-sidebar-list" id="sidebar-posts">
-              <li class="blog-sidebar-placeholder">Loading…</li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/the-countries-with-the-most-passionate-fifa-world-cup-fan-bases/"><span class="blog-sidebar-link__title">The Countries With the Most Passionate FIFA World Cup Fan Bases</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/why-defensive-discipline-wins-major-international-tournaments/"><span class="blog-sidebar-link__title">Why Defensive Discipline Wins Major International Tournaments</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/how-knockout-football-differs-from-group-stage-football/"><span class="blog-sidebar-link__title">How Knockout Football Differs From Group Stage Football</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
             </ul>
           </div>
           <div class="feature-card blog-sidebar-card blog-sidebar-cta">
@@ -273,7 +419,98 @@
     </article>
   </main>
 
-  <div id="partial-footer"></div>
+  <!--ssr:partial-footer-->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <a href="/" class="footer__logo" title="Asia888 — Home">Asia<span>888</span></a>
+                <p class="footer__desc"><strong>Asia888</strong> at <strong>asia888.cc</strong> is a one-wallet online casino and sportsbook for Southeast Asia—<strong>3,000+</strong> games, <strong>160+</strong> live tables, <strong>38+</strong> sports, deposits from <strong>RM20</strong>, and <strong>24/7</strong> live chat. One login covers slots, live dealers, and match betting.</p>
+                <p class="footer__cta">
+                    <a href="https://reffpa.com/L?tag=d_5496419m_1236c_&amp;site=5496419&amp;ad=1236" class="btn btn--primary btn--glow" target="_blank" rel="noopener noreferrer sponsored">Open Asia888</a>
+                </p>
+            </div>
+            <div>
+                <h4 class="footer__title">Games</h4>
+                <ul class="footer__links">
+                    <li><a href="/slots">Asia888 Slots</a></li>
+                    <li><a href="/live-casino">Live Casino</a></li>
+                    <li><a href="/sports">Sports Betting</a></li>
+                    <li><a href="/#games">Arcade &amp; Fishing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer__title">Promotions</h4>
+                <ul class="footer__links">
+                    <li><a href="/promotions">Asia888 Bonus Hub</a></li>
+                    <li><a href="/promotions">Welcome Pack</a></li>
+                    <li><a href="/promotions">Reload &amp; Cashback</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer__title">Help</h4>
+                <ul class="footer__links">
+                    <li><a href="/faq">Asia888 FAQ</a></li>
+                    <li><a href="/faq#contact-us">Contact us</a></li>
+                    <li><a href="/faq#responsible">Responsible play</a></li>
+                    <li><a href="/faq#arcade-fishing">Arcade &amp; fishing</a></li>
+                </ul>
+                <p class="footer__contact"><!--email_off--><a href="mailto:editorial@asia888.cc">editorial@asia888.cc</a><!--/email_off--></p>
+            </div>
+            <div>
+                <h4 class="footer__title">Legal</h4>
+                <ul class="footer__links">
+                    <li><a href="/about">About this site</a></li>
+                    <li><a href="/author/leonard-du">Leonard Du</a></li>
+                    <li><a href="/terms-conditions">Terms &amp; Conditions</a></li>
+                    <li><a href="/privacy-policy">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <nav class="footer__sitemap" aria-label="Asia888 site pages">
+            <ul class="footer__sitemap-list">
+                <li><a href="/">Home</a></li>
+                <li><a href="/slots">Slots</a></li>
+                <li><a href="/live-casino">Live casino</a></li>
+                <li><a href="/sports">Sports</a></li>
+                <li><a href="/promotions">Promotions</a></li>
+                <li><a href="/faq">FAQ</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/terms-conditions">Terms</a></li>
+                <li><a href="/privacy-policy">Privacy</a></li>
+                <li><a href="/sitemap.xml">Sitemap</a></li>
+            </ul>
+        </nav>
+        <div class="footer__trust">
+            <span class="footer__trust-label">18+ · Responsible gaming — free helplines</span>
+            <div class="footer__trust-links">
+                <a href="https://www.gamblingtherapy.org/en" target="_blank" rel="noopener noreferrer">Gambling Therapy</a>
+                <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+                <a href="https://www.befrienders.org.my/" target="_blank" rel="noopener noreferrer">Befrienders Malaysia</a>
+                <a href="https://www.ncpg.org.sg/" target="_blank" rel="noopener noreferrer">NCPG Singapore</a>
+                <a href="https://www.gamblinghelponline.org.au/" target="_blank" rel="noopener noreferrer">Gambling Help Online (AU)</a>
+                <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+            </div>
+            <span class="footer__trust-label footer__trust-label--secondary">Certification &amp; licensing</span>
+            <div class="footer__trust-links">
+                <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs — RNG certified</a>
+                <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA — fairness certified</a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">&copy; 2026 asia888.cc — Independent Asia88 Player Guide. All rights reserved.</p>
+            <div class="footer__disclosure" id="affiliate-disclosure">
+                <h4 class="footer__disclosure-title">Affiliate &amp; regulatory disclosure</h4>
+                <p><strong>asia888.cc</strong> is an independent information and affiliate guide—not the licensed operator. Asia888 (the brand we describe) operates under gaming licence <strong>ALSI-202504032-FI2</strong>, issued by the Government of Anjouan. Automated game outcomes are independently certified by <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs</a> and <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA</a>.</p>
+                <p>Primary <strong>Open Asia888</strong>, <strong>Launch Asia888</strong>, and <strong>Play now</strong> buttons are affiliate links (<code>rel="sponsored"</code>) that may earn a commission at no extra cost to you. Game counts, payment timings, and promotion caps are summaries—always confirm live figures in your signed-in cashier before you deposit or bet.</p>
+                <p>Editorial questions: <a href="mailto:editorial@asia888.cc">editorial@asia888.cc</a> or <a href="/faq#contact-us">contact us</a>. Reviewed by <a href="/author/leonard-du"><strong>Leonard Du</strong></a>, Senior Casino Specialist. Last reviewed: Dec 2026. Full methodology on <a href="/about">About</a>.</p>
+                <p class="footer__disclaimer">18+ only. Gambling can be addictive. Please play responsibly.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+<!--/ssr:partial-footer-->
 
   <script defer src="/js/load-partials.js"></script>
   <script defer src="/js/main.js"></script>

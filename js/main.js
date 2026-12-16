@@ -342,14 +342,24 @@ function initCountUp() {
 
     var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-                var el = entry.target;
-                var target = parseInt(el.getAttribute('data-count'), 10);
-                animateValue(el, 0, target, 1500);
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            var target = parseInt(el.getAttribute('data-count'), 10);
+            if (isNaN(target)) {
                 observer.unobserve(el);
+                return;
             }
+            var current = parseInt(String(el.textContent).replace(/[^\d]/g, ''), 10);
+            if (!isNaN(current) && current === target) {
+                el.classList.add('stat-item__value--pulse');
+                observer.unobserve(el);
+                return;
+            }
+            var start = Math.max(0, target - Math.min(target, 10));
+            animateValue(el, start, target, 1200);
+            observer.unobserve(el);
         });
-    }, { threshold: 0.5 });
+    }, { threshold: 0.35 });
 
     stats.forEach(function (el) { observer.observe(el); });
 }

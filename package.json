@@ -19,6 +19,8 @@
     "backfill": "node scripts/backfill-internal-links.js",
     "backfill:force": "node scripts/backfill-internal-links.js --force",
     "audit:links": "node scripts/audit-internal-links.js",
+    "link:enhance": "node scripts/enhance-site-linking.js",
+    "link:enhance:force": "node scripts/enhance-site-linking.js --force",
     "rename:images": "node scripts/bulk-rename-images.mjs",
     "build:webp": "node scripts/convert-assets-webp.mjs",
     "sync:images": "node scripts/sync-from-images-folder.mjs",

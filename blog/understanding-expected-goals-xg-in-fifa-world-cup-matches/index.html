@@ -105,7 +105,131 @@
 </head>
 
 <body data-page="blog" data-blog-slug="understanding-expected-goals-xg-in-fifa-world-cup-matches" data-related-slugs="tactical-trends-that-could-shape-the-next-fifa-world-cup,the-most-influential-midfielders-in-recent-fifa-world-cup-history,how-team-form-influences-fifa-world-cup-match-predictions">
-  <div id="partial-header"></div>
+  <!--ssr:partial-header-->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="/" class="header__logo" title="Asia888 — Home" aria-label="Asia888 home">
+                <img src="/assets/icons/logo.png" alt="Asia888" width="140" height="40" decoding="async">
+            </a>
+            <div class="header__toolbar">
+                <nav class="header__nav" aria-label="Main navigation">
+                    <a href="/#games">Games</a>
+                    <a href="/slots">Slots</a>
+                    <a href="/live-casino">Live Casino</a>
+                    <a href="/sports">Sports</a>
+                    <a href="/promotions">Promotions</a>
+                    <a href="/blog/">Blog</a>
+                    <a href="/faq">FAQ</a>
+                    <a href="/about">About</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="#" class="btn btn--outline header__login" style="display: none;">Login</a>
+                    <button type="button" class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu__surface">
+        <div class="mobile-menu__head">
+            <div class="mobile-menu__head-text">
+                <span class="mobile-menu__eyebrow">Navigate</span>
+                <span class="mobile-menu__title">Asia888</span>
+            </div>
+            <button type="button" class="mobile-menu__close" aria-label="Close menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+        <p class="mobile-menu__lede">Slots, live tables, sports — one wallet.</p>
+        <ul class="mobile-menu__list">
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Home</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/#games">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Games</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/slots">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v2M12 15v2M7 12h2M15 12h2"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Slots</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/live-casino">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M7 15h.01M12 15h.01"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Live Casino</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/sports">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 015 15M12 2a15 15 0 00-5 15"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Sports</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/promotions">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Promotions</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/blog/">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Blog</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/faq">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">FAQ</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/about">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">About</span>
+                </a>
+            </li>
+        </ul>
+        <div class="mobile-menu__footer">
+            <a href="#" class="btn btn--primary btn--glow mobile-menu__login">Login</a>
+        </div>
+    </div>
+</nav>
+<!--/ssr:partial-header-->
 
   <main id="main-content">
     <section class="section section--affiliate section--tight" data-animate aria-label="Open Asia888">
@@ -200,6 +324,7 @@
             
 
             <h2 id="what-is-xg">What is xG?</h2><p>Expected Goals (xG) is an advanced statistic that analyzes the quality of goal-scoring chances and the likelihood of a goal being scored from these chances. It typically incorporates various factors, including shot location, type, and defensive pressure. The xG metric emerged in the early 2000s and has revolutionized how fans, analysts, and coaches evaluate football matches, providing a deeper understanding of performance beyond traditional metrics like goals and assists.</p><p>For instance, a shot taken from close range will have a higher xG value compared to a long-range attempt. Therefore, xG quantifies the effectiveness of players and teams in creating and converting goal-scoring opportunities. This metric has gained popularity in recent years, particularly during major tournaments like the FIFA World Cup, where every match can be pivotal in determining a team's fate.</p><p>Additionally, xG does not simply account for whether or not a goal is scored; it assigns a value to every shot based on its likelihood of resulting in a goal. This nuanced approach allows teams to evaluate their performance even if they failed to score and provides insight into their attacking prowess.</p><h2 id="importance-of-xg">The Importance of xG in World Cup Statistics</h2><p>World Cup statistics encompass a variety of metrics used to assess team and player performance during the tournament. xG serves as a vital tool in this analysis, offering insights into how various teams perform relative to the number of goals they score or concede. By assessing xG, analysts can determine whether a team is overperforming or underperforming given the chances they create and concede.</p><p>This is crucial during the World Cup, where the stakes are incredibly high, and every match can lead to elimination. Teams with a high xG but low goal tally might be performing well, indicating they are creating ample opportunities. On the other hand, a low xG could signal issues in both offensive and defensive tactics, suggesting that a team struggles to create scoring chances or is frequently allowing the opposition to capitalize on their own opportunities.</p><p>Furthermore, xG aids in making tactical decisions. For example, if a team analyzes their xG data before a key match and sees they consistently have higher expected goals against a particular opponent, they may choose to adopt a more aggressive strategy to capitalize on those opportunities. This decision-making enhances their chances of victory, making the analysis of xG even more critical for coaches and teams aiming for success on the world stage.</p><h2 id="calculating-xg">Calculating Expected Goals (xG)</h2><p>The calculation of xG involves complex algorithms that analyze game data to assign values to every shot taken during a match. Factors considered in this calculation include:</p><ul><li><strong>Shot Distance:</strong> The farther the shot is from the goal, generally the lower the xG value. For instance, shots taken from outside the penalty box will have lower expected goal values compared to those taken inside the box.</li><li><strong>Shot Angle:</strong> A shot from a more acute angle often has a diminished chance of hitting the back of the net. For example, a shot taken from the corner of the 18-yard box will have a lower xG value than one taken directly in front of the goal.</li><li><strong>Defensive Pressure:</strong> Shots taken under heavy defensive pressure usually have lower xG values due to the increased difficulty in scoring.</li><li><strong>Shot Type:</strong> Different types of shots (such as headers, volleys, or shots taken with a weaker foot) have varying probabilities of success. A header from six yards out often has a higher xG value compared to a long-range effort.</li></ul><p>After gathering data from matches, analysts can process this information to create xG values for each shot and aggregate those numbers to present a comprehensive xG score for players and teams throughout the tournament. This score also serves as a teaching tool for coaches, showing which areas their players excel and where improvements can be made.</p><p>As advances in technology continue to promote more detailed data collection and refinement in calculations, the scope of xG will likely expand, allowing for increasingly precise evaluations of performance. This ongoing evolution makes establishing xG standards a key area for football analysts.</p><h2 id="xg-vs-traditional-stats">xG vs. Traditional Statistics</h2><p>While traditional statistics, such as goals scored, assists, or total shots taken, provide a basic framework for analysis, they often lack the contextual insights necessary to fully assess a player or team’s performance during a match. xG offers a deeper look into the story behind those numbers.</p><p>For instance, a player who scores a goal from a chance with a very low xG value may have benefitted from luck, while another player might have missed a high xG opportunity, illuminating areas necessitating improvement. These insights are invaluable for coaches, who can use them to refine their team’s strategies or identify key players who could be pivotal in specific match situations.</p><p>To illustrate this point, consider a match where a striker has scored a goal from an impossible angle with a low xG. In contrast, their teammate may have missed a clear chance right in front of the goal with a high xG value. This disparity presents a more complex narrative regarding their performances that a simple goal tally would miss.</p><p>Moreover, xG allows a comparison between players and teams across different eras and leagues. Traditional statistics don’t always account for varying levels of defensive quality and styles of play, but xG can normalize these differences, offering a uniform metric to analyze performance. As a result, fans can engage in more meaningful discussions about player and team efficiency during the World Cup and beyond, comparing performances in a way that transcends mere goals scored.</p><h2 id="xg-and-teams-success">xG and Team Success</h2><p>The relationship between xG and a team's success in the FIFA World Cup can be quite significant. Teams with high xG scores typically have a higher probability of winning matches, as they create more high-quality goal-scoring opportunities than their opponents. Analyzing xG allows teams to identify their strengths and weaknesses effectively and adapt their playing styles accordingly.</p><p>Further, the correlation between a team's xG and their actual goals scored can reveal crucial information about their efficiency. A team with a high xG but low actual goal tally may need to address their finishing skills, while a team achieving high success with lower xG may be capitalizing on fortunate circumstances. Understanding these metrics can provide insight into long-term performance trends.</p><p>For example, if a team consistently outperforms their xG in matches, it may indicate that they are relying on world-class finishing from specific players or exceptional goalkeeping. Conversely, teams consistently falling short of their xG could require tactical adjustments or a focus on developing certain key players.</p><p>This nuanced understanding of the interplay between xG and team performance becomes a pivotal aspect of strategies on the world stage. Teams can tailor their training based on these insights, emphasizing areas where they need to improve in order to maximize their chances for success in future tournaments.</p><h2 id="xg-in-recent-world-cups">xG in Recent World Cups</h2><p>In recent FIFA World Cups, including the 2018 tournament in Russia, xG has played a vital role in assessing team performances and outcomes. Various analysts, commentators, and fans lean on xG to provide context to traditional match statistics. This helps illustrate the often unpredictable nature of knockout stages, where a single goal can completely alter a team’s trajectory in the tournament.</p><p>During the last two tournaments, numerous matches saw significant differences between actual goals scored and xG values. For instance, strong attacking teams sometimes failed to convert high-xG situations, while other teams with lower xG capitalized on their fewer chances effectively. Take the famous penalty shootout between England and Colombia in 2018; despite England having a higher xG throughout extra time, the match ended up relying on penalty kicks, making xG even more interesting to analyze post-match.</p><p>This disparity often leads to discussions about tactics, player psychology, and sheer luck during the World Cup. By analyzing xG in these tournaments, analysts can identify trends, commonalities, and noteworthy performances that may go unnoticed when relying solely on traditional statistics. This can further enhance the viewing experience for football fans, who can engage more deeply with the matches and appreciate the tactical nuances involved.</p><p>Moreover, notable players, like Harry Kane during the 2018 World Cup, not only achieved the Golden Boot but also had a high xG, although his successful conversion of chances showed high efficiency. Analyzing such performances through the lens of xG can heighten discussions about what makes a player truly effective on the world stage.</p><h2 id="future-of-xg">The Future of xG in Football</h2><p>The future of expected goals in football appears promising, with advancements in technology and data analysis paving the way for even more refined metrics. As more teams adopt analytical approaches to assess gameplay, the use of xG will likely become more mainstream in coaching and tactical discussions. This evolution could lead to a paradigm shift in how fans, analysts, and pundits evaluate player and team performances.</p><p>Future developments may include more granular data, with xG becoming a multi-faceted metric. This could allow for different xG values based on variations in game context or player dynamics, accommodating complexities such as player fatigue and game pace.</p><p>Enhanced data visualization tools could provide fans with real-time insights during matches, allowing them to appreciate the nuances of goal-scoring opportunities as they unfold. The integration of augmented reality and artificial intelligence could make presentation of xG data even more engaging and informative, bringing fans closer to the action on the field.</p><p>Incorporating machine learning models could further deepen the understanding of expected goals, leading to predictive analysis about when and where future goals might occur based on historical xG data. As the game continues to evolve and grow, expected goals will remain an essential tool for understanding the beautiful game, especially during thrilling competitions such as the FIFA World Cup, making it increasingly fascinating for fans, analysts, and players alike.</p>
+<p class="article-see-also"><strong>See also on this guide:</strong> <a href="/blog/tactical-trends-that-could-shape-the-next-fifa-world-cup/" title="Tactical Trends That Could Shape">Tactical Trends That Could Shape</a> the Next FIFA World Cup,<a href="/blog/the-most-influential-midfielders-in-recent-fifa-world-cup-history/" title="The Most Influential Midfielders in">The Most Influential Midfielders in</a> Recent FIFA World Cup History,<a href="/blog/how-team-form-influences-fifa-world-cup-match-predictions/" title="How Team Form Influences FIFA">How Team Form Influences FIFA</a> World Cup Match Predictions.</p>
           </div>
 
           <section class="section section--tight blog-inline-cta">
@@ -236,9 +361,9 @@
                   </div>
                   <p class="blog-inline-cta__accent-label">All in one place</p>
                   <ul class="blog-inline-cta__accent-tags">
-                    <li><span class="blog-inline-cta__accent-chip">Slots</span></li>
-                    <li><span class="blog-inline-cta__accent-chip">Live casino</span></li>
-                    <li><span class="blog-inline-cta__accent-chip">Sports</span></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/slots">Slots</a></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/live-casino">Live casino</a></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/sports">Sports</a></li>
                   </ul>
                   <p class="blog-inline-cta__accent-foot">From <strong>RM20</strong> top-ups</p>
                 </div>
@@ -246,10 +371,29 @@
             </div>
           </section>
 
+          <!-- site-graph -->
+          <section class="site-graph" aria-label="Asia888 guides and editorial trust">
+            <h2 class="site-graph__title">Explore Asia888 on this site</h2>
+            <ul class="site-graph__list">
+              <li><a href="/slots">Slots &amp; jackpots</a></li>
+              <li><a href="/live-casino">Live casino tables</a></li>
+              <li><a href="/sports">Sports &amp; esports betting</a></li>
+              <li><a href="/promotions">Bonuses &amp; promotions</a></li>
+              <li><a href="/faq">FAQ — login, FPX &amp; withdrawals</a></li>
+              <li><a href="/blog/">Blog guides</a></li>
+              <li><a href="/about">About &amp; affiliate disclosure</a></li>
+              <li><a href="/author/leonard-du">Reviewer — Leonard Du</a></li>
+            </ul>
+            <p class="site-graph__sources">Independent context: <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs</a> · <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA</a> · <a href="https://www.gamblingtherapy.org/en" target="_blank" rel="noopener noreferrer">Gambling Therapy</a></p>
+          </section>
+
           <section class="article-related blog-related" id="related-posts" aria-label="Related posts">
             <h2 class="section__title blog-related__title">Related posts</h2>
-            <p class="blog-related-placeholder">Loading related posts…</p>
-            <ul class="blog-related-list" hidden></ul>
+            <ul class="blog-related-list">
+              <li><a class="blog-related-link" href="/blog/tactical-trends-that-could-shape-the-next-fifa-world-cup/"><strong>Tactical Trends That Could Shape the Next FIFA World Cup</strong><span class="blog-related-link__ex">Explore emerging tactical strategies that may define the next FIFA World Cup and the evolution of teams' gameplay.</span></a></li>
+              <li><a class="blog-related-link" href="/blog/the-most-influential-midfielders-in-recent-fifa-world-cup-history/"><strong>The Most Influential Midfielders in Recent FIFA World Cup History</strong><span class="blog-related-link__ex">Explore the game-changing midfielders who made history in recent FIFA World Cups.</span></a></li>
+              <li><a class="blog-related-link" href="/blog/how-team-form-influences-fifa-world-cup-match-predictions/"><strong>How Team Form Influences FIFA World Cup Match Predictions</strong><span class="blog-related-link__ex">Explore how team performance and form impact FIFA World Cup predictions, including statistical analysis and key factors influencing match ou…</span></a></li>
+            </ul>
           </section>
         </div>
 
@@ -257,7 +401,9 @@
           <div class="feature-card blog-sidebar-card">
             <h3 class="blog-sidebar__heading">Recent posts</h3>
             <ul class="blog-sidebar-list" id="sidebar-posts">
-              <li class="blog-sidebar-placeholder">Loading…</li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/the-countries-with-the-most-passionate-fifa-world-cup-fan-bases/"><span class="blog-sidebar-link__title">The Countries With the Most Passionate FIFA World Cup Fan Bases</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/why-defensive-discipline-wins-major-international-tournaments/"><span class="blog-sidebar-link__title">Why Defensive Discipline Wins Major International Tournaments</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/how-knockout-football-differs-from-group-stage-football/"><span class="blog-sidebar-link__title">How Knockout Football Differs From Group Stage Football</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
             </ul>
           </div>
           <div class="feature-card blog-sidebar-card blog-sidebar-cta">
@@ -274,7 +420,98 @@
     </article>
   </main>
 
-  <div id="partial-footer"></div>
+  <!--ssr:partial-footer-->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <a href="/" class="footer__logo" title="Asia888 — Home">Asia<span>888</span></a>
+                <p class="footer__desc"><strong>Asia888</strong> at <strong>asia888.cc</strong> is a one-wallet online casino and sportsbook for Southeast Asia—<strong>3,000+</strong> games, <strong>160+</strong> live tables, <strong>38+</strong> sports, deposits from <strong>RM20</strong>, and <strong>24/7</strong> live chat. One login covers slots, live dealers, and match betting.</p>
+                <p class="footer__cta">
+                    <a href="https://reffpa.com/L?tag=d_5496419m_1236c_&amp;site=5496419&amp;ad=1236" class="btn btn--primary btn--glow" target="_blank" rel="noopener noreferrer sponsored">Open Asia888</a>
+                </p>
+            </div>
+            <div>
+                <h4 class="footer__title">Games</h4>
+                <ul class="footer__links">
+                    <li><a href="/slots">Asia888 Slots</a></li>
+                    <li><a href="/live-casino">Live Casino</a></li>
+                    <li><a href="/sports">Sports Betting</a></li>
+                    <li><a href="/#games">Arcade &amp; Fishing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer__title">Promotions</h4>
+                <ul class="footer__links">
+                    <li><a href="/promotions">Asia888 Bonus Hub</a></li>
+                    <li><a href="/promotions">Welcome Pack</a></li>
+                    <li><a href="/promotions">Reload &amp; Cashback</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer__title">Help</h4>
+                <ul class="footer__links">
+                    <li><a href="/faq">Asia888 FAQ</a></li>
+                    <li><a href="/faq#contact-us">Contact us</a></li>
+                    <li><a href="/faq#responsible">Responsible play</a></li>
+                    <li><a href="/faq#arcade-fishing">Arcade &amp; fishing</a></li>
+                </ul>
+                <p class="footer__contact"><!--email_off--><a href="mailto:editorial@asia888.cc">editorial@asia888.cc</a><!--/email_off--></p>
+            </div>
+            <div>
+                <h4 class="footer__title">Legal</h4>
+                <ul class="footer__links">
+                    <li><a href="/about">About this site</a></li>
+                    <li><a href="/author/leonard-du">Leonard Du</a></li>
+                    <li><a href="/terms-conditions">Terms &amp; Conditions</a></li>
+                    <li><a href="/privacy-policy">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <nav class="footer__sitemap" aria-label="Asia888 site pages">
+            <ul class="footer__sitemap-list">
+                <li><a href="/">Home</a></li>
+                <li><a href="/slots">Slots</a></li>
+                <li><a href="/live-casino">Live casino</a></li>
+                <li><a href="/sports">Sports</a></li>
+                <li><a href="/promotions">Promotions</a></li>
+                <li><a href="/faq">FAQ</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/terms-conditions">Terms</a></li>
+                <li><a href="/privacy-policy">Privacy</a></li>
+                <li><a href="/sitemap.xml">Sitemap</a></li>
+            </ul>
+        </nav>
+        <div class="footer__trust">
+            <span class="footer__trust-label">18+ · Responsible gaming — free helplines</span>
+            <div class="footer__trust-links">
+                <a href="https://www.gamblingtherapy.org/en" target="_blank" rel="noopener noreferrer">Gambling Therapy</a>
+                <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+                <a href="https://www.befrienders.org.my/" target="_blank" rel="noopener noreferrer">Befrienders Malaysia</a>
+                <a href="https://www.ncpg.org.sg/" target="_blank" rel="noopener noreferrer">NCPG Singapore</a>
+                <a href="https://www.gamblinghelponline.org.au/" target="_blank" rel="noopener noreferrer">Gambling Help Online (AU)</a>
+                <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+            </div>
+            <span class="footer__trust-label footer__trust-label--secondary">Certification &amp; licensing</span>
+            <div class="footer__trust-links">
+                <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs — RNG certified</a>
+                <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA — fairness certified</a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">&copy; 2026 asia888.cc — Independent Asia88 Player Guide. All rights reserved.</p>
+            <div class="footer__disclosure" id="affiliate-disclosure">
+                <h4 class="footer__disclosure-title">Affiliate &amp; regulatory disclosure</h4>
+                <p><strong>asia888.cc</strong> is an independent information and affiliate guide—not the licensed operator. Asia888 (the brand we describe) operates under gaming licence <strong>ALSI-202504032-FI2</strong>, issued by the Government of Anjouan. Automated game outcomes are independently certified by <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs</a> and <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA</a>.</p>
+                <p>Primary <strong>Open Asia888</strong>, <strong>Launch Asia888</strong>, and <strong>Play now</strong> buttons are affiliate links (<code>rel="sponsored"</code>) that may earn a commission at no extra cost to you. Game counts, payment timings, and promotion caps are summaries—always confirm live figures in your signed-in cashier before you deposit or bet.</p>
+                <p>Editorial questions: <a href="mailto:editorial@asia888.cc">editorial@asia888.cc</a> or <a href="/faq#contact-us">contact us</a>. Reviewed by <a href="/author/leonard-du"><strong>Leonard Du</strong></a>, Senior Casino Specialist. Last reviewed: Dec 2026. Full methodology on <a href="/about">About</a>.</p>
+                <p class="footer__disclaimer">18+ only. Gambling can be addictive. Please play responsibly.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+<!--/ssr:partial-footer-->
 
   <script defer src="/js/load-partials.js"></script>
   <script defer src="/js/main.js"></script>

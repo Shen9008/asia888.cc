@@ -105,7 +105,131 @@
 </head>
 
 <body data-page="blog" data-blog-slug="why-defensive-discipline-wins-major-international-tournaments" data-related-slugs="how-knockout-football-differs-from-group-stage-football,a-beginners-guide-to-following-the-fifa-world-cup-like-an-expert,understanding-expected-goals-xg-in-fifa-world-cup-matches">
-  <div id="partial-header"></div>
+  <!--ssr:partial-header-->
+<header class="header" id="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="/" class="header__logo" title="Asia888 — Home" aria-label="Asia888 home">
+                <img src="/assets/icons/logo.png" alt="Asia888" width="140" height="40" decoding="async">
+            </a>
+            <div class="header__toolbar">
+                <nav class="header__nav" aria-label="Main navigation">
+                    <a href="/#games">Games</a>
+                    <a href="/slots">Slots</a>
+                    <a href="/live-casino">Live Casino</a>
+                    <a href="/sports">Sports</a>
+                    <a href="/promotions">Promotions</a>
+                    <a href="/blog/">Blog</a>
+                    <a href="/faq">FAQ</a>
+                    <a href="/about">About</a>
+                </nav>
+                <div class="header__actions">
+                    <a href="#" class="btn btn--outline header__login" style="display: none;">Login</a>
+                    <button type="button" class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<div class="mobile-menu-backdrop" id="mobile-menu-backdrop" aria-hidden="true"></div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu__surface">
+        <div class="mobile-menu__head">
+            <div class="mobile-menu__head-text">
+                <span class="mobile-menu__eyebrow">Navigate</span>
+                <span class="mobile-menu__title">Asia888</span>
+            </div>
+            <button type="button" class="mobile-menu__close" aria-label="Close menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+        <p class="mobile-menu__lede">Slots, live tables, sports — one wallet.</p>
+        <ul class="mobile-menu__list">
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 22V12h6v10"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Home</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/#games">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Games</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/slots">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v2M12 15v2M7 12h2M15 12h2"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Slots</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/live-casino">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M7 15h.01M12 15h.01"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Live Casino</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/sports">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 015 15M12 2a15 15 0 00-5 15"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Sports</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/promotions">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Promotions</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/blog/">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">Blog</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/faq">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">FAQ</span>
+                </a>
+            </li>
+            <li class="mobile-menu__item">
+                <a class="mobile-menu__link" href="/about">
+                    <span class="mobile-menu__icon" aria-hidden="true">
+                        <svg class="mobile-menu__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+                    </span>
+                    <span class="mobile-menu__label">About</span>
+                </a>
+            </li>
+        </ul>
+        <div class="mobile-menu__footer">
+            <a href="#" class="btn btn--primary btn--glow mobile-menu__login">Login</a>
+        </div>
+    </div>
+</nav>
+<!--/ssr:partial-header-->
 
   <main id="main-content">
     <section class="section section--affiliate section--tight" data-animate aria-label="Open Asia888">
@@ -200,6 +324,7 @@
             
 
             <h2 id="importance-of-defensive-discipline">The Importance of Defensive Discipline</h2><p>In tournament football, the quality and performance of teams often hinge on defensive discipline. This attribute not only refers to the physical aspects of defense but encompasses organization, communication, and a collective mindset. Teams that prioritize defending as a unified front tend to perform better over the course of knockout stages, where a single slip can lead to elimination. Defensive discipline extends beyond just preventing goals; it creates a platform for launching counter-attacks, controlling the pace of the game, and dictating the rhythm of play.</p><p>Defensive discipline sets the foundation upon which teams build their strategies. In high-stakes matches, maintaining formation and structure becomes paramount, especially against aggressive attacking teams. A disciplined defense can absorb pressure, making critical interceptions and blocking shots, thereby limiting scoring opportunities for opponents. Furthermore, it instills confidence within the players. Knowing that the defense is robust encourages more attacking football from midfield and forward players, balancing offensive and defensive responsibilities.</p><p>Interestingly, defensive discipline also leads to greater resilience in the face of adversity. During crucial moments of a tournament, players can experience immense pressure. A well-drilled defense can alleviate this pressure by remaining composed, thus maintaining focus on executing tactics effectively. This psychological strength often separates the best teams from the rest, enabling them to progress further in tournaments where other teams falter under stress.</p><h2 id="successful-teams-and-defensive-strategy">Successful Teams and Their Defensive Strategies</h2><p>Looking at the landscape of tournament football, several successful teams have exemplified how defensive discipline contributes to victory. For instance, the Italian national team has long been celebrated for its tactical prowess in defense, famously adopting the Catenaccio system, which emphasizes tight, strategic positioning and quick counter-attacks. Their historical success, including multiple World Cup wins, can largely be attributed to this disciplined approach.</p><p>Italy’s success in tournament football demonstrates that effectively structured defenses can thwart even the most aggressive attacks. In the 1982 FIFA World Cup, Italy used a mix of traditional tactics and innovative formations, emphasizing tight defense while utilizing forwards like Paolo Rossi, who excelled in counter-attacks.</p><p>Similarly, teams like the German national team showcase an adaptive style, fluidly transitioning between robust defensive stances and rapid counter-attacks. The discipline of players like Franz Beckenbauer and later generations illustrates how strong defensive strategies can blend into overall gameplay, making these teams formidable opponents at international tournaments. Germany's triumph in the 2014 World Cup is a prime example, where a disciplined defense under coach Joachim Löw complemented their dynamic attack.</p><p>Clubs such as Chelsea in the UEFA Champions League have also demonstrated this concept. Under coach José Mourinho, they emphasized defensive solidity, winning the tournament in 2012 by showcasing how a strong defensive unit could be effective against more offensively gifted teams, such as Barcelona. Their counter-attacking play exemplified the balance that comes from having defensive discipline paired with opportunistic offense.</p><h2 id="historical-examples-of-defensive-success">Historical Examples of Defensive Success</h2><p>Throughout the decades, historical tournaments provide illustrative examples of the impact that defensive discipline has on a team's success. The 1990 FIFA World Cup saw West Germany capture the title while conceding only two goals throughout the entire tournament. This achievement was no accident; their defense was meticulously organized and anticipated opponents' strategies, demonstrating the effectiveness of defensive discipline.</p><p>In the 2004 UEFA Euro, Greece's unexpected triumph showcased how a team could leverage staunch defensive tactics to overcome technically superior opponents. Under coach Otto Rehhagel, Greece exemplified how stringent tactical discipline in defense can frustrate offense-heavy teams, leading them to victory against notable opponents, including France and Portugal.</p><p>The 2006 FIFA World Cup also highlighted defensive prowess as Italy claimed the trophy. Their success was heavily reliant on a combination of skilled defenders like Gianluigi Buffon and Fabio Cannavaro, who not only excelled in individual performances but also embodied the teamwork needed for a solid defensive foundation. Italy's successful penalty shootout against France in the final underscored their defensive discipline, as they maintained composure under pressure, securing the title.</p><h2 id="analyzing-modern-tournament-football">Analyzing Modern Tournament Football</h2><p>The modern era of tournament football continues to evolve, yet the value of defensive discipline remains unchanged. Teams are increasingly adopting analytics to assess defensive efficiencies, relying on statistics to gauge player performance in defensive roles. Advanced metrics now play a crucial role in understanding not just where players are on the field, but how well they execute their defensive duties, including interceptions, tackles, and overall defensive contributions.</p><p>Clubs such as Atletico Madrid have demonstrated that a strong defensive unit, led by a passionate coach like Diego Simeone, can compete effectively against teams known for their offensive flair, such as Barcelona and Real Madrid. Atletico's defensive discipline is reflected in their formations that often feature three central defenders, allowing them to maintain compactness while still being prepared for quick transitions into offensive play.</p><p>Analysis from recent tournaments reveals that teams with a solid defensive framework not only concede fewer goals but also create a psychological edge in matches. When opponents face a well-organized defense, their confidence wavers, leading to mistakes that can be exploited. The combination of physical preparation and psychological fortitude is crucial in tournament football today.</p><h2 id="psychological-aspects-of-defensive-play">Psychological Aspects of Defensive Play</h2><p>The psychology of players within a defensively disciplined system has significant implications for tournament dynamics. Players who understand their roles and trust their teammates create a resilient backline that can withstand pressure. This understanding fosters teamwork and minimizes mistakes, crucial during high-stakes matches where nerves can run high.</p><p>A psychologically astute coach will build a system that not only emphasizes physical training but also mental conditioning. Strategies like visualization and scenario-based training prepare players for various match situations, reinforcing the importance of remaining composed under pressure. As noted by teams that excel in high-stakes situations, a team that fosters unity and psychological resilience enhances its chances of success in narrow-margin tournament football.</p><p>The individual mindset of players also plays a crucial role; defenders like Sergio Ramos often exemplify leadership qualities and mental toughness. His tenacity and ability to thrive in pressure situations set the tone for Real Madrid and the Spanish national team's defensive discipline. Such psychological assets, combined with technical skills, contribute to a team's success in tournament settings.</p><h2 id="defensive-discipline-in-players-training">Defensive Discipline in Players' Training</h2><p>To build a culture of defensive discipline, players' training regimens must incorporate specific drills that enhance individual and collective defensive skills. Training should emphasize communication, positioning, and working as a unit to fend off opposing attackers. Drills that simulate match scenarios can help players develop tactics and adapt to various formations and explosive offensive strategies from opponents.</p><p>Emerging from grassroots programs, young players must be instilled with a strong defensive ethic. Training techniques that prioritize defensive understanding, such as shadowing and marking exercises, set the stage for future success. Coaches at both club and national levels must ensure that players learn the importance of their responsibilities in a defensive context, thus preparing them for the challenges of tournament football.</p><p>Moreover, observing professional teams and their defensive training methods provides insight. For example, the defensive drills used by Manchester City under Pep Guardiola prioritize not only marking but also spacing and anticipating attacking runs. This holistic approach ingrains a proactive mentality into players, ensuring they are not merely reactive when defending but are instead involved in the game’s strategic aspect.</p><h2 id="future-of-defensive-tactics">The Future of Defensive Tactics</h2><p>The landscape of tournament football will undoubtedly continue to evolve as teams learn from past successes and failures. Future trends may see an increased emphasis on smart defensive formations that allow for greater flexibility in play, fostering both defensive stability and offensive opportunities. Tactical innovations, such as the integration of technology and data analysis, can further enhance defensive strategies.</p><p></p><p>Furthermore, with the rise of positional play, teams may increasingly adopt fluid movements where players shift roles during the game. This evolution means that defensive discipline will require adaptability and intelligence on the pitch, as players might need to switch from defending to attacking seamlessly.</p><p>Moreover, the concept of defensive discipline may expand to incorporate a more holistic approach, where every player, regardless of position, is involved in defensive responsibilities. In doing so, teams can cultivate a seamless transition between defense and attack, achieving a synergy that can prove defining in major tournaments. As coaches and analysts study game footage and player performances, the insights gained will continue to shape the evolution of defensive tactics in tournament football.</p>
+<p class="article-see-also"><strong>See also on this guide:</strong> <a href="/blog/how-knockout-football-differs-from-group-stage-football/" title="How Knockout Football Differs From">How Knockout Football Differs From</a> Group Stage Football,<a href="/blog/a-beginners-guide-to-following-the-fifa-world-cup-like-an-expert/" title="A Beginner’s Guide to Following">A Beginner’s Guide to Following</a> the FIFA World Cup Like an Expert,<a href="/blog/understanding-expected-goals-xg-in-fifa-world-cup-matches/" title="Understanding Expected Goals (xG) in">Understanding Expected Goals (xG) in</a> FIFA World Cup Matches.</p>
           </div>
 
           <section class="section section--tight blog-inline-cta">
@@ -236,9 +361,9 @@
                   </div>
                   <p class="blog-inline-cta__accent-label">All in one place</p>
                   <ul class="blog-inline-cta__accent-tags">
-                    <li><span class="blog-inline-cta__accent-chip">Slots</span></li>
-                    <li><span class="blog-inline-cta__accent-chip">Live casino</span></li>
-                    <li><span class="blog-inline-cta__accent-chip">Sports</span></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/slots">Slots</a></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/live-casino">Live casino</a></li>
+                    <li><a class="blog-inline-cta__accent-chip" href="/sports">Sports</a></li>
                   </ul>
                   <p class="blog-inline-cta__accent-foot">From <strong>RM20</strong> top-ups</p>
                 </div>
@@ -246,10 +371,29 @@
             </div>
           </section>
 
+          <!-- site-graph -->
+          <section class="site-graph" aria-label="Asia888 guides and editorial trust">
+            <h2 class="site-graph__title">Explore Asia888 on this site</h2>
+            <ul class="site-graph__list">
+              <li><a href="/slots">Slots &amp; jackpots</a></li>
+              <li><a href="/live-casino">Live casino tables</a></li>
+              <li><a href="/sports">Sports &amp; esports betting</a></li>
+              <li><a href="/promotions">Bonuses &amp; promotions</a></li>
+              <li><a href="/faq">FAQ — login, FPX &amp; withdrawals</a></li>
+              <li><a href="/blog/">Blog guides</a></li>
+              <li><a href="/about">About &amp; affiliate disclosure</a></li>
+              <li><a href="/author/leonard-du">Reviewer — Leonard Du</a></li>
+            </ul>
+            <p class="site-graph__sources">Independent context: <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs</a> · <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA</a> · <a href="https://www.gamblingtherapy.org/en" target="_blank" rel="noopener noreferrer">Gambling Therapy</a></p>
+          </section>
+
           <section class="article-related blog-related" id="related-posts" aria-label="Related posts">
             <h2 class="section__title blog-related__title">Related posts</h2>
-            <p class="blog-related-placeholder">Loading related posts…</p>
-            <ul class="blog-related-list" hidden></ul>
+            <ul class="blog-related-list">
+              <li><a class="blog-related-link" href="/blog/how-knockout-football-differs-from-group-stage-football/"><strong>How Knockout Football Differs From Group Stage Football</strong><span class="blog-related-link__ex">Explore the key differences between knockout football and group stage football, along with the strategies involved in each format.</span></a></li>
+              <li><a class="blog-related-link" href="/blog/a-beginners-guide-to-following-the-fifa-world-cup-like-an-expert/"><strong>A Beginner’s Guide to Following the FIFA World Cup Like an Expert</strong><span class="blog-related-link__ex">Discover essential tips and insights to follow the FIFA World Cup with expertise, enhancing your viewing experience and knowledge.</span></a></li>
+              <li><a class="blog-related-link" href="/blog/understanding-expected-goals-xg-in-fifa-world-cup-matches/"><strong>Understanding Expected Goals (xG) in FIFA World Cup Matches</strong><span class="blog-related-link__ex">Explore the concept of expected goals (xG) in FIFA World Cups, revealing how this metric enhances our understanding of match performance and…</span></a></li>
+            </ul>
           </section>
         </div>
 
@@ -257,7 +401,9 @@
           <div class="feature-card blog-sidebar-card">
             <h3 class="blog-sidebar__heading">Recent posts</h3>
             <ul class="blog-sidebar-list" id="sidebar-posts">
-              <li class="blog-sidebar-placeholder">Loading…</li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/the-countries-with-the-most-passionate-fifa-world-cup-fan-bases/"><span class="blog-sidebar-link__title">The Countries With the Most Passionate FIFA World Cup Fan Bases</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/how-knockout-football-differs-from-group-stage-football/"><span class="blog-sidebar-link__title">How Knockout Football Differs From Group Stage Football</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
+              <li class="blog-sidebar-item"><a class="blog-sidebar-link" href="/blog/a-beginners-guide-to-following-the-fifa-world-cup-like-an-expert/"><span class="blog-sidebar-link__title">A Beginner’s Guide to Following the FIFA World Cup Like an Expert</span><time class="blog-sidebar-link__date" datetime="2026-06-16">16 Jun 2026</time></a></li>
             </ul>
           </div>
           <div class="feature-card blog-sidebar-card blog-sidebar-cta">
@@ -274,7 +420,98 @@
     </article>
   </main>
 
-  <div id="partial-footer"></div>
+  <!--ssr:partial-footer-->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <a href="/" class="footer__logo" title="Asia888 — Home">Asia<span>888</span></a>
+                <p class="footer__desc"><strong>Asia888</strong> at <strong>asia888.cc</strong> is a one-wallet online casino and sportsbook for Southeast Asia—<strong>3,000+</strong> games, <strong>160+</strong> live tables, <strong>38+</strong> sports, deposits from <strong>RM20</strong>, and <strong>24/7</strong> live chat. One login covers slots, live dealers, and match betting.</p>
+                <p class="footer__cta">
+                    <a href="https://reffpa.com/L?tag=d_5496419m_1236c_&amp;site=5496419&amp;ad=1236" class="btn btn--primary btn--glow" target="_blank" rel="noopener noreferrer sponsored">Open Asia888</a>
+                </p>
+            </div>
+            <div>
+                <h4 class="footer__title">Games</h4>
+                <ul class="footer__links">
+                    <li><a href="/slots">Asia888 Slots</a></li>
+                    <li><a href="/live-casino">Live Casino</a></li>
+                    <li><a href="/sports">Sports Betting</a></li>
+                    <li><a href="/#games">Arcade &amp; Fishing</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer__title">Promotions</h4>
+                <ul class="footer__links">
+                    <li><a href="/promotions">Asia888 Bonus Hub</a></li>
+                    <li><a href="/promotions">Welcome Pack</a></li>
+                    <li><a href="/promotions">Reload &amp; Cashback</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer__title">Help</h4>
+                <ul class="footer__links">
+                    <li><a href="/faq">Asia888 FAQ</a></li>
+                    <li><a href="/faq#contact-us">Contact us</a></li>
+                    <li><a href="/faq#responsible">Responsible play</a></li>
+                    <li><a href="/faq#arcade-fishing">Arcade &amp; fishing</a></li>
+                </ul>
+                <p class="footer__contact"><!--email_off--><a href="mailto:editorial@asia888.cc">editorial@asia888.cc</a><!--/email_off--></p>
+            </div>
+            <div>
+                <h4 class="footer__title">Legal</h4>
+                <ul class="footer__links">
+                    <li><a href="/about">About this site</a></li>
+                    <li><a href="/author/leonard-du">Leonard Du</a></li>
+                    <li><a href="/terms-conditions">Terms &amp; Conditions</a></li>
+                    <li><a href="/privacy-policy">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <nav class="footer__sitemap" aria-label="Asia888 site pages">
+            <ul class="footer__sitemap-list">
+                <li><a href="/">Home</a></li>
+                <li><a href="/slots">Slots</a></li>
+                <li><a href="/live-casino">Live casino</a></li>
+                <li><a href="/sports">Sports</a></li>
+                <li><a href="/promotions">Promotions</a></li>
+                <li><a href="/faq">FAQ</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/blog/">Blog</a></li>
+                <li><a href="/terms-conditions">Terms</a></li>
+                <li><a href="/privacy-policy">Privacy</a></li>
+                <li><a href="/sitemap.xml">Sitemap</a></li>
+            </ul>
+        </nav>
+        <div class="footer__trust">
+            <span class="footer__trust-label">18+ · Responsible gaming — free helplines</span>
+            <div class="footer__trust-links">
+                <a href="https://www.gamblingtherapy.org/en" target="_blank" rel="noopener noreferrer">Gambling Therapy</a>
+                <a href="https://www.gamblersanonymous.org/" target="_blank" rel="noopener noreferrer">Gamblers Anonymous</a>
+                <a href="https://www.befrienders.org.my/" target="_blank" rel="noopener noreferrer">Befrienders Malaysia</a>
+                <a href="https://www.ncpg.org.sg/" target="_blank" rel="noopener noreferrer">NCPG Singapore</a>
+                <a href="https://www.gamblinghelponline.org.au/" target="_blank" rel="noopener noreferrer">Gambling Help Online (AU)</a>
+                <a href="https://www.begambleaware.org/" target="_blank" rel="noopener noreferrer">BeGambleAware</a>
+            </div>
+            <span class="footer__trust-label footer__trust-label--secondary">Certification &amp; licensing</span>
+            <div class="footer__trust-links">
+                <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs — RNG certified</a>
+                <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA — fairness certified</a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p class="footer__copyright">&copy; 2026 asia888.cc — Independent Asia88 Player Guide. All rights reserved.</p>
+            <div class="footer__disclosure" id="affiliate-disclosure">
+                <h4 class="footer__disclosure-title">Affiliate &amp; regulatory disclosure</h4>
+                <p><strong>asia888.cc</strong> is an independent information and affiliate guide—not the licensed operator. Asia888 (the brand we describe) operates under gaming licence <strong>ALSI-202504032-FI2</strong>, issued by the Government of Anjouan. Automated game outcomes are independently certified by <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs</a> and <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA</a>.</p>
+                <p>Primary <strong>Open Asia888</strong>, <strong>Launch Asia888</strong>, and <strong>Play now</strong> buttons are affiliate links (<code>rel="sponsored"</code>) that may earn a commission at no extra cost to you. Game counts, payment timings, and promotion caps are summaries—always confirm live figures in your signed-in cashier before you deposit or bet.</p>
+                <p>Editorial questions: <a href="mailto:editorial@asia888.cc">editorial@asia888.cc</a> or <a href="/faq#contact-us">contact us</a>. Reviewed by <a href="/author/leonard-du"><strong>Leonard Du</strong></a>, Senior Casino Specialist. Last reviewed: Dec 2026. Full methodology on <a href="/about">About</a>.</p>
+                <p class="footer__disclaimer">18+ only. Gambling can be addictive. Please play responsibly.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+<!--/ssr:partial-footer-->
 
   <script defer src="/js/load-partials.js"></script>
   <script defer src="/js/main.js"></script>

@@ -99,7 +99,9 @@
                 var relPh = document.querySelector('.blog-related-placeholder');
                 var related = getRelatedSlugs().map(function (s) { return bySlug[s]; }).filter(Boolean);
 
-                if (relList && related.length) {
+                if (relList && relList.querySelector('li') && !relList.hasAttribute('hidden')) {
+                    if (relPh) relPh.style.display = 'none';
+                } else if (relList && related.length) {
                     relList.hidden = false;
                     relList.innerHTML = related.map(function (p) {
                         var url = '/blog/' + encodeURIComponent(p.slug) + '/';

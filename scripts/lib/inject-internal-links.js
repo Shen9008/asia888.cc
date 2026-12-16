@@ -17,7 +17,7 @@ const EXCLUDED_PHRASES = new Set([
  * @returns {string} HTML with internal links injected
  */
 function injectInternalLinks(html, blogs, currentSlug, opts = {}) {
-  const maxLinks = opts.maxLinks ?? 10;
+  const maxLinks = opts.maxLinks ?? 8;
   const maxPerSlug = opts.maxPerSlug ?? 1;
   const relatedSlugs = opts.relatedSlugs instanceof Set
     ? opts.relatedSlugs

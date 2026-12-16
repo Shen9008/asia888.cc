@@ -3,6 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const { injectInternalLinks } = require('./lib/inject-internal-links.js');
+const { injectSiteHubLinks, injectAuthorityLinks } = require('./lib/site-linking.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const BLOG_DIR = path.join(ROOT, 'blog');
@@ -52,7 +53,9 @@ function backfillFile(filePath, blogs, force) {
 
   const blogEntry = blogs.find((b) => b.slug === slug);
   const relatedSlugs = new Set(blogEntry?.related_posts || []);
-  const injected = injectInternalLinks(innerHtml, blogs, slug, { relatedSlugs });
+  let injected = injectInternalLinks(innerHtml, blogs, slug, { relatedSlugs, maxLinks: 8 });
+  injected = injectSiteHubLinks(injected, { maxHubLinks: 5 });
+  injected = injectAuthorityLinks(injected, { maxAuthorityLinks: 3 });
 
   if (injected === originalInnerHtml) {
     return { status: 'skip', reason: 'no links added' };

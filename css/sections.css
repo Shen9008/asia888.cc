@@ -991,6 +991,113 @@
     display: block;
 }
 
+.seo-aside__pick {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.8125rem;
+    font-weight: 500;
+}
+
+.seo-aside__pick span {
+    color: var(--text);
+    line-height: 1.3;
+}
+
+.seo-aside__pick-media {
+    display: block;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    aspect-ratio: 220 / 131;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.seo-aside__pick:hover .seo-aside__pick-media,
+.seo-aside__pick:focus-visible .seo-aside__pick-media {
+    transform: scale(1.02);
+    box-shadow: 0 10px 28px rgba(20, 184, 166, 0.15);
+}
+
+.seo-aside__pick:focus-visible {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 2px;
+    border-radius: var(--radius-md);
+}
+
+.home-faq__list {
+    display: grid;
+    gap: 1.25rem;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+.home-faq__item {
+    padding: 1.15rem 1.25rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.home-faq__item h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.05rem;
+}
+
+.home-faq__item p {
+    margin: 0;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
+.home-faq__cta {
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.stat-item__value--pulse {
+    animation: statValuePulse 0.65s ease-out;
+}
+
+@keyframes statValuePulse {
+    0% { transform: scale(1); }
+    45% { transform: scale(1.08); color: var(--primary-light); }
+    100% { transform: scale(1); }
+}
+
+.footer__copyright {
+    margin: 0 0 1rem;
+    font-weight: 500;
+}
+
+.footer__disclosure {
+    text-align: left;
+    max-width: 52rem;
+}
+
+.footer__disclosure-title {
+    margin: 0 0 0.65rem;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.footer__disclosure p {
+    margin: 0 0 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.55;
+    color: var(--text-muted);
+}
+
+.footer__disclosure .footer__disclaimer {
+    margin-bottom: 0;
+    font-weight: 500;
+    color: var(--text);
+}
+
 /* FAQ TOC rail — sticky column, scroll-spy (.is-active), overflow fade */
 .seo-content--faq-rail .seo-content__aside--faq {
     display: flex;

@@ -6,9 +6,12 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const BLOG_DIR = path.join(ROOT, 'blog');
 
-const PROSE_REGEX = /<div class="article-prose">\s*([\s\S]*?)\s*<\/div>\s*\n\s*<!-- CTA Block -->/;
-const PROSE_REGEX_ALT = /<div class="article-prose">\s*([\s\S]*?)\s*<\/div>\s*\n\s*<section class="article-cta"/;
+const PROSE_REGEX =
+  /<div class="article-prose(?: [^"]*)?">\s*([\s\S]*?)\s*<\/div>\s*\n\s*<!-- CTA Block -->/;
+const PROSE_REGEX_ALT =
+  /<div class="article-prose(?: [^"]*)?">\s*([\s\S]*?)\s*<\/div>\s*\n\s*<section class="[^"]*\bblog-inline-cta\b[^"]*"/;
 const INTERNAL_LINK_RE = /href="\/blog\/([^/"]+)\//g;
+const HUB_LINK_RE = /href="\/(slots|live-casino|sports|promotions|faq|about|author\/leonard-du)(?:\/|")/g;
 
 function getArticlePaths() {
   const entries = fs.readdirSync(BLOG_DIR, { withFileTypes: true });
@@ -39,8 +42,12 @@ function auditFile(filePath) {
   while ((m = INTERNAL_LINK_RE.exec(proseHtml)) !== null) {
     linkedSlugs.push(m[1]);
   }
+  let hubCount = 0;
+  while (HUB_LINK_RE.exec(proseHtml) !== null) {
+    hubCount += 1;
+  }
 
-  return { slug, count: linkedSlugs.length, linkedSlugs };
+  return { slug, count: linkedSlugs.length, hubCount, linkedSlugs };
 }
 
 function run() {
@@ -54,7 +61,9 @@ function run() {
   let zeroCount = 0;
   for (const r of results) {
     const status = r.count === 0 ? '  <-- needs attention' : '';
-    console.log(`  ${r.slug.padEnd(55)} ${String(r.count).padStart(2)} links${status}`);
+    console.log(
+      `  ${r.slug.padEnd(55)} blog:${String(r.count).padStart(2)} hub:${String(r.hubCount || 0).padStart(2)}${status}`,
+    );
     if (r.count === 0) zeroCount++;
   }
 

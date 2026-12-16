@@ -1217,3 +1217,116 @@
     line-height: 1.35;
     margin: 0;
 }
+
+.site-graph {
+    margin: 2rem 0 0;
+    padding: 1.25rem 1.35rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.site-graph__title {
+    margin: 0 0 0.85rem;
+    font-size: 1.05rem;
+}
+
+.site-graph__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem 1rem;
+    margin: 0 0 0.85rem;
+    padding: 0;
+    list-style: none;
+}
+
+.site-graph__list a {
+    color: var(--primary-light);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.site-graph__list a:hover {
+    text-decoration: underline;
+}
+
+.site-graph__sources {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.site-explore__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+@media (min-width: 768px) {
+    .site-explore__grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .site-graph__list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.site-explore__card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    background: rgba(15, 23, 42, 0.5);
+    text-decoration: none;
+    color: var(--text-primary);
+    min-height: 100%;
+    transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.site-explore__card:hover {
+    border-color: rgba(94, 234, 212, 0.35);
+    transform: translateY(-1px);
+}
+
+.site-explore__card span {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+.site-explore__external {
+    margin: 1.25rem 0 0;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
+.blog-inline-cta__accent-chip {
+    text-decoration: none;
+}
+
+.blog-sidebar-cta__text--secondary {
+    margin-top: 0.35rem;
+    font-size: 0.82rem;
+}
+
+.article-see-also {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+}
+
+.article-see-also a {
+    color: var(--primary-light);
+}

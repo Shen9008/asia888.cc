@@ -6,7 +6,7 @@ const { walkHtml, injectPartials } = require('./lib/inject-partials.js');
 const { bundleCss } = require('./lib/bundle-css.js');
 
 const ROOT = path.resolve(__dirname, '..');
-const CSS_HREF = '/css/site.css?v=20260918';
+const CSS_HREF = '/css/site.css?v=20261213';
 const BYLINE =
   '        <p class="page-byline">Reviewed by <a href="/author/leonard-du">Leonard Du</a>, Senior Casino Specialist. Last reviewed Sep 2026. Affiliate information — see <a href="/about">About</a>.</p>';
 
