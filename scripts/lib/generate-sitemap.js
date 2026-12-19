@@ -6,73 +6,120 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '../..');
-const SITEMAP_PATH = path.join(ROOT, 'sitemap.xml');
+const SITEMAP_INDEX = path.join(ROOT, 'sitemap.xml');
+const SITEMAPS_DIR = path.join(ROOT, 'sitemaps');
+const PAGES_SITEMAP = path.join(SITEMAPS_DIR, 'pages.xml');
+const BLOG_SITEMAP = path.join(SITEMAPS_DIR, 'blog.xml');
 const BLOGS_JSON_PATH = path.join(ROOT, 'assets/data/blogs.json');
 
-/**
- * Canonical blog index URL prefix (SITE_BASE_URL + BLOG_BASE_PATH).
- * Uses the URL API so a path like `blog` cannot concatenated-merge into `https://asia888.ccblog/`.
- */
+const SITE = (process.env.SITE_BASE_URL || 'https://asia888.cc').replace(/\/$/, '');
+const TODAY = new Date().toISOString().slice(0, 10);
+
+const STATIC_PAGES = [
+  { loc: `${SITE}/`, changefreq: 'weekly', priority: '1', lastmod: TODAY },
+  { loc: `${SITE}/slots`, changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
+  { loc: `${SITE}/live-casino`, changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
+  { loc: `${SITE}/sports`, changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
+  { loc: `${SITE}/promotions`, changefreq: 'weekly', priority: '0.85', lastmod: TODAY },
+  { loc: `${SITE}/faq`, changefreq: 'monthly', priority: '0.8', lastmod: TODAY },
+  { loc: `${SITE}/about`, changefreq: 'monthly', priority: '0.7', lastmod: TODAY },
+  { loc: `${SITE}/author/leonard-du`, changefreq: 'monthly', priority: '0.6', lastmod: TODAY },
+  { loc: `${SITE}/terms-conditions`, changefreq: 'yearly', priority: '0.4', lastmod: TODAY },
+  { loc: `${SITE}/privacy-policy`, changefreq: 'yearly', priority: '0.4', lastmod: TODAY },
+  { loc: `${SITE}/blog/`, changefreq: 'weekly', priority: '0.75', lastmod: TODAY },
+];
+
 function blogBaseUrl() {
-  const originStr = process.env.SITE_BASE_URL || 'https://asia888.cc';
-  const origin = new URL(originStr.endsWith('/') ? originStr : `${originStr}/`);
+  const origin = new URL(`${SITE}/`);
   let seg = String(process.env.BLOG_BASE_PATH != null ? process.env.BLOG_BASE_PATH : 'blog').trim();
   seg = seg.replace(/^\/+|\/+$/g, '');
   if (!seg) seg = 'blog';
   return new URL(`${seg}/`, origin).href;
 }
 
-const MARK_START = '  <!-- Blog Posts -->';
-const MARK_END = '  <!-- /Blog Posts -->';
+function escapeXml(s) {
+  return String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function renderUrlset(entries) {
+  const body = entries
+    .map(
+      (e) => `  <url>
+    <loc>${escapeXml(e.loc)}</loc>
+    <lastmod>${escapeXml(e.lastmod)}</lastmod>
+    <changefreq>${e.changefreq}</changefreq>
+    <priority>${e.priority}</priority>
+  </url>`,
+    )
+    .join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${body}
+</urlset>
+`;
+}
+
+function renderIndex(lastmods) {
+  const items = [
+    { loc: `${SITE}/sitemaps/pages.xml`, lastmod: lastmods.pages },
+    { loc: `${SITE}/sitemaps/blog.xml`, lastmod: lastmods.blog },
+  ]
+    .map(
+      (s) => `  <sitemap>
+    <loc>${escapeXml(s.loc)}</loc>
+    <lastmod>${escapeXml(s.lastmod)}</lastmod>
+  </sitemap>`,
+    )
+    .join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${items}
+</sitemapindex>
+`;
+}
+
+function latestBlogDate(blogs) {
+  let latest = '2025-01-01';
+  for (const b of blogs) {
+    const d = b.published_date || b.synced_at?.slice(0, 10) || '';
+    if (d && d > latest) latest = d.slice(0, 10);
+  }
+  return latest;
+}
 
 /**
- * Rebuilds the blog section of sitemap.xml from blogs.json.
- * Preserves all non-blog URL entries.
+ * Writes sitemap index + pages.xml + blog.xml (valid sitemap XML, no comments inside urlset).
  */
 function generateSitemap(opts = {}) {
-  const sitemapPath = opts.sitemapPath || SITEMAP_PATH;
   const blogsPath = opts.blogsPath || BLOGS_JSON_PATH;
-
   let blogs = [];
-  try {
-    const raw = fs.readFileSync(blogsPath, 'utf8');
-    blogs = JSON.parse(raw);
-    if (!Array.isArray(blogs)) blogs = [];
-  } catch (err) {
-    throw new Error(`Failed to read blogs.json: ${err.message}`);
-  }
-
-  let sitemap = fs.readFileSync(sitemapPath, 'utf8');
-
-  const blogSectionStart = sitemap.indexOf(MARK_START);
-  const blogSectionEnd = sitemap.indexOf(MARK_END, blogSectionStart);
-
-  if (blogSectionStart < 0 || blogSectionEnd < 0) {
-    throw new Error(
-      `Could not find blog markers in sitemap.xml (expected "${MARK_START.trim()}" and "${MARK_END.trim()}").`,
-    );
-  }
-
-  const before = sitemap.slice(0, blogSectionStart + MARK_START.length);
-  const after = sitemap.slice(blogSectionEnd);
+  const raw = fs.readFileSync(blogsPath, 'utf8');
+  blogs = JSON.parse(raw);
+  if (!Array.isArray(blogs)) blogs = [];
 
   const base = blogBaseUrl();
+  const blogEntries = blogs.map((b) => ({
+    loc: `${base}${b.slug}/`,
+    lastmod: (b.published_date || b.synced_at?.slice(0, 10) || '2025-01-01').slice(0, 10),
+    changefreq: 'monthly',
+    priority: '0.7',
+  }));
 
-  const blogUrls = blogs.map((b) => {
-    const slug = b.slug || '';
-    const lastmod = b.published_date || '2025-01-01';
-    return `  <url>
-    <loc>${base}${slug}/</loc>
-    <lastmod>${lastmod}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>`;
-  }).join('\n');
+  fs.mkdirSync(SITEMAPS_DIR, { recursive: true });
+  fs.writeFileSync(PAGES_SITEMAP, renderUrlset(STATIC_PAGES), 'utf8');
+  fs.writeFileSync(BLOG_SITEMAP, renderUrlset(blogEntries), 'utf8');
 
-  const inner = blogs.length ? `\n${blogUrls}\n` : '\n';
-  const updated = before + inner + after;
-  fs.writeFileSync(sitemapPath, updated, 'utf8');
-  return sitemapPath;
+  const index = renderIndex({
+    pages: TODAY,
+    blog: latestBlogDate(blogs),
+  });
+  fs.writeFileSync(SITEMAP_INDEX, index, 'utf8');
+
+  return { index: SITEMAP_INDEX, pages: PAGES_SITEMAP, blog: BLOG_SITEMAP, urlCount: STATIC_PAGES.length + blogEntries.length };
 }
 
 module.exports = { generateSitemap };

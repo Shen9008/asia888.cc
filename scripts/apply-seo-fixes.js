@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 const { walkHtml, injectPartials } = require('./lib/inject-partials.js');
 const { bundleCss } = require('./lib/bundle-css.js');
+const { generateSitemap } = require('./lib/generate-sitemap.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const CSS_HREF = '/css/site.css?v=20261213';
@@ -177,14 +178,8 @@ function applySeoFixes() {
   }
   console.log('html changed', changed);
 
-  const xmlPath = path.join(ROOT, 'sitemap.xml');
-  const xmlBefore = fs.readFileSync(xmlPath, 'utf8');
-  const xmlAfter = rewritePrettyUrls(xmlBefore)
-    .replace(
-      /https:\/\/asia888\.cc\/(slots|live-casino|sports|promotions|faq|terms-conditions|privacy-policy)\.html/g,
-      'https://asia888.cc/$1',
-    );
-  if (xmlAfter !== xmlBefore) fs.writeFileSync(xmlPath, xmlAfter, 'utf8');
+  const sitemap = generateSitemap();
+  console.log('sitemap urls', sitemap.urlCount);
 
   const injected = injectPartials();
   return { htmlChanged: changed, injected };
