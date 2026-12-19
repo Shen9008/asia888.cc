@@ -6,7 +6,8 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '../..');
-const SITEMAP_INDEX = path.join(ROOT, 'sitemap.xml');
+const SITEMAP_MAIN = path.join(ROOT, 'sitemap.xml');
+const SITEMAP_INDEX = path.join(ROOT, 'sitemap-index.xml');
 const SITEMAPS_DIR = path.join(ROOT, 'sitemaps');
 const PAGES_SITEMAP = path.join(SITEMAPS_DIR, 'pages.xml');
 const BLOG_SITEMAP = path.join(SITEMAPS_DIR, 'blog.xml');
@@ -85,41 +86,51 @@ ${items}
 function latestBlogDate(blogs) {
   let latest = '2025-01-01';
   for (const b of blogs) {
-    const d = b.published_date || b.synced_at?.slice(0, 10) || '';
-    if (d && d > latest) latest = d.slice(0, 10);
+    const d = (b.published_date || b.synced_at?.slice(0, 10) || '').slice(0, 10);
+    if (d && d > latest) latest = d;
   }
   return latest;
 }
 
 /**
- * Writes sitemap index + pages.xml + blog.xml (valid sitemap XML, no comments inside urlset).
+ * Writes:
+ * - sitemap.xml — single urlset (primary for GSC; robots.txt points here)
+ * - sitemap-index.xml + sitemaps/*.xml — optional split copies
  */
 function generateSitemap(opts = {}) {
   const blogsPath = opts.blogsPath || BLOGS_JSON_PATH;
-  let blogs = [];
   const raw = fs.readFileSync(blogsPath, 'utf8');
-  blogs = JSON.parse(raw);
+  let blogs = JSON.parse(raw);
   if (!Array.isArray(blogs)) blogs = [];
 
   const base = blogBaseUrl();
-  const blogEntries = blogs.map((b) => ({
-    loc: `${base}${b.slug}/`,
-    lastmod: (b.published_date || b.synced_at?.slice(0, 10) || '2025-01-01').slice(0, 10),
-    changefreq: 'monthly',
-    priority: '0.7',
-  }));
+  const blogEntries = blogs
+    .filter((b) => b && b.slug)
+    .map((b) => ({
+      loc: `${base}${b.slug}/`,
+      lastmod: (b.published_date || b.synced_at?.slice(0, 10) || '2025-01-01').slice(0, 10),
+      changefreq: 'monthly',
+      priority: '0.7',
+    }));
+
+  const allEntries = [...STATIC_PAGES, ...blogEntries];
 
   fs.mkdirSync(SITEMAPS_DIR, { recursive: true });
+  const mainXml = renderUrlset(allEntries);
+  fs.writeFileSync(SITEMAP_MAIN, mainXml, 'utf8');
   fs.writeFileSync(PAGES_SITEMAP, renderUrlset(STATIC_PAGES), 'utf8');
   fs.writeFileSync(BLOG_SITEMAP, renderUrlset(blogEntries), 'utf8');
+  fs.writeFileSync(
+    SITEMAP_INDEX,
+    renderIndex({ pages: TODAY, blog: latestBlogDate(blogs) }),
+    'utf8',
+  );
 
-  const index = renderIndex({
-    pages: TODAY,
-    blog: latestBlogDate(blogs),
-  });
-  fs.writeFileSync(SITEMAP_INDEX, index, 'utf8');
-
-  return { index: SITEMAP_INDEX, pages: PAGES_SITEMAP, blog: BLOG_SITEMAP, urlCount: STATIC_PAGES.length + blogEntries.length };
+  return {
+    main: SITEMAP_MAIN,
+    urlCount: allEntries.length,
+    blogCount: blogEntries.length,
+  };
 }
 
 module.exports = { generateSitemap };
