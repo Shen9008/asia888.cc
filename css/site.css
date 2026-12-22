@@ -2086,6 +2086,55 @@ a.footer__logo:hover {
     }
 }
 
+.trust-top {
+    background: rgba(15, 23, 42, 0.92);
+    border-bottom: 1px solid var(--border-default);
+    padding: 0.65rem 0;
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    color: var(--text-secondary);
+}
+
+.trust-top__text {
+    margin: 0;
+}
+
+.trust-top__text code {
+    font-size: 0.75rem;
+    opacity: 0.9;
+}
+
+.trust-top__badge {
+    display: inline-block;
+    margin-right: 0.35rem;
+    padding: 0.1rem 0.4rem;
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.04em;
+    color: var(--text-primary);
+    background: rgba(212, 175, 55, 0.2);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: var(--radius-sm);
+}
+
+.article-rg-notice {
+    margin: 0 auto 1.5rem;
+    max-width: var(--container-max, 72rem);
+    padding: 0 1.25rem;
+}
+
+.article-rg-notice p {
+    margin: 0;
+    padding: 0.85rem 1rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    background: var(--bg-card);
+    border: 1px solid var(--border-default);
+    border-left: 3px solid rgba(212, 175, 55, 0.6);
+    border-radius: var(--radius-md);
+}
+
 /* Page Hero (subpages) */
 .page-hero {
     position: relative;

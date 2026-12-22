@@ -24,6 +24,8 @@ const STATIC_PAGES = [
   { loc: `${SITE}/promotions`, changefreq: 'weekly', priority: '0.85', lastmod: TODAY },
   { loc: `${SITE}/faq`, changefreq: 'monthly', priority: '0.8', lastmod: TODAY },
   { loc: `${SITE}/about`, changefreq: 'monthly', priority: '0.7', lastmod: TODAY },
+  { loc: `${SITE}/contact`, changefreq: 'yearly', priority: '0.5', lastmod: TODAY },
+  { loc: `${SITE}/responsible-gambling`, changefreq: 'yearly', priority: '0.55', lastmod: TODAY },
   { loc: `${SITE}/author/leonard-du`, changefreq: 'monthly', priority: '0.6', lastmod: TODAY },
   { loc: `${SITE}/terms-conditions`, changefreq: 'yearly', priority: '0.4', lastmod: TODAY },
   { loc: `${SITE}/privacy-policy`, changefreq: 'yearly', priority: '0.4', lastmod: TODAY },

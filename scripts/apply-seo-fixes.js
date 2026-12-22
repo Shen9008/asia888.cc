@@ -9,10 +9,10 @@ const { generateSitemap } = require('./lib/generate-sitemap.js');
 const ROOT = path.resolve(__dirname, '..');
 const CSS_HREF = '/css/site.css?v=20261213';
 const BYLINE =
-  '        <p class="page-byline">Reviewed by <a href="/author/leonard-du">Leonard Du</a>, Senior Casino Specialist. Last reviewed Sep 2026. Affiliate information — see <a href="/about">About</a>.</p>';
+  '        <p class="page-byline">Reviewed by <a href="/author/leonard-du">Leonard Du</a>, Senior Casino Specialist. Last reviewed December 2026. <a href="/about#affiliate">Affiliate disclosure</a>.</p>';
 
 const URL_PAGES =
-  'slots|live-casino|sports|promotions|faq|terms-conditions|privacy-policy|about';
+  'slots|live-casino|sports|promotions|faq|terms-conditions|privacy-policy|about|contact|responsible-gambling';
 
 const PRELOAD_BY_FILE = {
   'slots.html': '/assets/img/banners/slots.webp',
@@ -23,6 +23,8 @@ const PRELOAD_BY_FILE = {
   'about.html': '/assets/img/banners/faq.webp',
   'terms-conditions.html': '/assets/img/banners/faq.webp',
   'privacy-policy.html': '/assets/img/banners/faq.webp',
+  'contact.html': '/assets/img/banners/faq.webp',
+  'responsible-gambling.html': '/assets/img/banners/faq.webp',
   '404.html': '/assets/img/banners/faq.webp',
 };
 

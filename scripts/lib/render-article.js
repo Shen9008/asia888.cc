@@ -13,6 +13,22 @@ const { injectInto } = require('./inject-partials.js');
 const ROOT = path.resolve(__dirname, '../..');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts/templates/article.template.html');
 const BLOG_DIR = path.join(ROOT, 'blog');
+const ARTICLE_RG = fs.readFileSync(path.join(ROOT, 'partials/article-rg-notice.html'), 'utf8').trim();
+
+function formatDisplayDate(iso) {
+  if (!iso) return '';
+  const d = new Date(iso.length === 10 ? `${iso}T12:00:00Z` : iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+}
+
+function buildBlogByline(normalized) {
+  const pub = formatDisplayDate(normalized.published_date) || '[TODO: publish date]';
+  const rev =
+    formatDisplayDate(normalized.updated_date_iso || normalized.cms_updated_at || normalized.synced_at) ||
+    'December 2026';
+  return `<p class="page-byline">Published ${pub} · Reviewed by <a href="/author/leonard-du">Leonard Du</a>, Senior Casino Specialist · Last updated ${rev}. <a href="/about#affiliate">Affiliate disclosure</a>.</p>`;
+}
 
 /**
  * Builds TOC HTML from toc_json.
@@ -187,11 +203,17 @@ function renderArticle(normalized, opts = {}) {
     '{{OG_IMAGE_URL}}': ogImage,
     '{{FAQ_SCHEMA_SCRIPT}}': faqScript,
     '{{RELATED_POST_SLUGS}}': (normalized.related_posts || []).join(','),
+    '{{BLOG_BYLINE}}': buildBlogByline(normalized),
   };
 
   for (const [token, value] of Object.entries(replacements)) {
     template = template.split(token).join(value);
   }
+
+  template = template.replace(
+    /<!--ssr:partial-article-rg-->[\s\S]*?<!--\/ssr:partial-article-rg-->/,
+    `<!--ssr:partial-article-rg-->\n          ${ARTICLE_RG}\n          <!--/ssr:partial-article-rg-->`,
+  );
 
   const outDir = path.join(BLOG_DIR, normalized.slug);
   const outPath = path.join(outDir, 'index.html');
