@@ -35,8 +35,13 @@ function formatDate(iso) {
   };
 }
 
-function buildRelatedPostsHtml(relatedSlugs, bySlug) {
-  const related = (relatedSlugs || []).map((s) => bySlug[s]).filter(Boolean);
+function buildRelatedPostsHtml(relatedSlugs, bySlug, opts = {}) {
+  let slugs = relatedSlugs || [];
+  if (opts.resolveFromSlug && opts.blogs?.length) {
+    const { resolveRelatedSlugs } = require('./link-clusters.js');
+    slugs = resolveRelatedSlugs(opts.resolveFromSlug, opts.blogs, opts.limit || 3);
+  }
+  const related = slugs.map((s) => bySlug[s]).filter(Boolean);
   if (!related.length) {
     return {
       listHtml:

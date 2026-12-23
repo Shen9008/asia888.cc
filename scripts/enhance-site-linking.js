@@ -12,6 +12,7 @@ const {
   buildRelatedPostsHtml,
   buildSidebarRecentHtml,
 } = require('./lib/build-blog-aside-html.js');
+const { appendClusterSeeAlso } = require('./lib/link-clusters.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const BLOG_DIR = path.join(ROOT, 'blog');
@@ -87,6 +88,7 @@ function enrichProse(innerHtml, blogs, slug, relatedSlugs, force) {
   });
   html = injectSiteHubLinks(html, { maxHubLinks: 5 });
   html = injectAuthorityLinks(html, { maxAuthorityLinks: 3 });
+  html = appendClusterSeeAlso(html, slug, blogs, { minBlogLinks: 2 });
   const bySlug = Object.fromEntries(blogs.filter((b) => b.slug).map((b) => [b.slug, b]));
   html = appendRelatedSeeAlso(html, [...relatedSlugs], bySlug);
   return html;
@@ -95,7 +97,11 @@ function enrichProse(innerHtml, blogs, slug, relatedSlugs, force) {
 function patchRelatedAndSidebar(content, slug, blogs) {
   const bySlug = Object.fromEntries(blogs.filter((b) => b.slug).map((b) => [b.slug, b]));
   const entry = bySlug[slug] || {};
-  const { listHtml, hasList } = buildRelatedPostsHtml(entry.related_posts || [], bySlug);
+  const { listHtml, hasList } = buildRelatedPostsHtml(entry.related_posts || [], bySlug, {
+    resolveFromSlug: slug,
+    blogs,
+    limit: 3,
+  });
 
   let next = content;
   const relatedSectionRe =

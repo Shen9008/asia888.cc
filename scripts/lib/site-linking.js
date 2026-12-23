@@ -55,6 +55,41 @@ const SITE_HUB_RULES = [
     ],
   },
   {
+    href: '/asia888-review',
+    title: 'Asia888 review — licence, safety & affiliate disclosure',
+    phrases: [
+      'Asia888 review',
+      'is Asia888 legit',
+      'Asia888 platform',
+      'trust Asia888',
+    ],
+  },
+  {
+    href: '/deposits-withdrawals',
+    title: 'Deposits & withdrawals on Asia888',
+    phrases: [
+      'fast withdrawal',
+      'withdrawal delay',
+      'deposit methods',
+      'FPX deposit',
+    ],
+  },
+  {
+    href: '/bonus-wagering',
+    title: 'Bonus wagering requirements explained',
+    phrases: [
+      'wagering requirement',
+      'turnover requirement',
+      'bonus wagering',
+      '30× wagering',
+    ],
+  },
+  {
+    href: '/responsible-gambling',
+    title: 'Responsible gambling tools and helplines',
+    phrases: ['responsible gambling page', 'self-exclusion tools'],
+  },
+  {
     href: '/faq',
     title: 'Asia888 FAQ — login, deposits, withdrawals',
     phrases: [
@@ -216,6 +251,9 @@ function buildSiteGraphBlock() {
           <section class="site-graph" aria-label="Asia888 guides and editorial trust">
             <h2 class="site-graph__title">Explore Asia888 on this site</h2>
             <ul class="site-graph__list">
+              <li><a href="/asia888-review">Asia888 review</a></li>
+              <li><a href="/deposits-withdrawals">Payments guide</a></li>
+              <li><a href="/bonus-wagering">Bonus wagering</a></li>
               <li><a href="/slots">Slots &amp; jackpots</a></li>
               <li><a href="/live-casino">Live casino tables</a></li>
               <li><a href="/sports">Sports &amp; esports betting</a></li>
@@ -223,6 +261,7 @@ function buildSiteGraphBlock() {
               <li><a href="/faq">FAQ — login, FPX &amp; withdrawals</a></li>
               <li><a href="/blog/">Blog guides</a></li>
               <li><a href="/about">About &amp; affiliate disclosure</a></li>
+              <li><a href="/responsible-gambling">Responsible gambling</a></li>
               <li><a href="/author/leonard-du">Reviewer — Leonard Du</a></li>
             </ul>
             <p class="site-graph__sources">Independent context: <a href="https://www.itechlabs.com/" target="_blank" rel="noopener noreferrer">iTechLabs</a> · <a href="https://ecogra.org/" target="_blank" rel="noopener noreferrer">eCOGRA</a> · <a href="https://www.gamblingtherapy.org/en" target="_blank" rel="noopener noreferrer">Gambling Therapy</a></p>
@@ -231,11 +270,23 @@ function buildSiteGraphBlock() {
 
 const SITE_GRAPH_MARKER = '<!-- site-graph -->';
 
+const SITE_GRAPH_SECTION_RE =
+  /<!-- site-graph -->\s*<section class="site-graph"[\s\S]*?<\/section>/;
+
 function ensureSiteGraphInArticle(html) {
-  if (html.includes('class="site-graph"') || html.includes(SITE_GRAPH_MARKER)) return html;
+  const block = `${SITE_GRAPH_MARKER}\n          ${buildSiteGraphBlock().trim()}`;
+  if (SITE_GRAPH_SECTION_RE.test(html)) {
+    return html.replace(SITE_GRAPH_SECTION_RE, block);
+  }
+  if (html.includes('class="site-graph"')) {
+    return html.replace(
+      /<section class="site-graph"[\s\S]*?<\/section>/,
+      buildSiteGraphBlock().trim(),
+    );
+  }
   const anchor = '<section class="article-related blog-related"';
   if (html.includes(anchor)) {
-    return html.replace(anchor, `${SITE_GRAPH_MARKER}\n          ${buildSiteGraphBlock().trim()}\n\n          ${anchor}`);
+    return html.replace(anchor, `${block}\n\n          ${anchor}`);
   }
   return html;
 }

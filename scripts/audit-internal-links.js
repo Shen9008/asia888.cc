@@ -11,7 +11,8 @@ const PROSE_REGEX =
 const PROSE_REGEX_ALT =
   /<div class="article-prose(?: [^"]*)?">\s*([\s\S]*?)\s*<\/div>\s*\n\s*<section class="[^"]*\bblog-inline-cta\b[^"]*"/;
 const INTERNAL_LINK_RE = /href="\/blog\/([^/"]+)\//g;
-const HUB_LINK_RE = /href="\/(slots|live-casino|sports|promotions|faq|about|author\/leonard-du)(?:\/|")/g;
+const HUB_LINK_RE =
+  /href="\/(slots|live-casino|sports|promotions|faq|about|contact|responsible-gambling|asia888-review|deposits-withdrawals|bonus-wagering|author\/leonard-du)(?:\/|")/g;
 
 function getArticlePaths() {
   const entries = fs.readdirSync(BLOG_DIR, { withFileTypes: true });

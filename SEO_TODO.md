@@ -38,6 +38,13 @@ Placeholders and approvals tracked across SEO phases. Do not treat bracketed ite
 - [ ] Fill **[TODO]** rows in review summary tables (provider links, pros/cons, testing notes).
 - [ ] **Mega888 / PG Soft series** provider hub merges — not executed (audit: keep/rewrite only).
 
-## Phase 6+
+## Phase 6 — internal links & crawlability (implemented)
 
-- [ ] **Preview host** `*.asia888-cc.pages.dev` — noindex or 301 to `asia888.cc` (deployment approval).
+- [x] **Topic clusters** — `assets/data/link-clusters-phase6.json` + `see also` fallbacks for thin in-prose links.
+- [x] **Site graph** on all blog posts (pillars + trust hubs); **related posts** enriched from clusters.
+- [x] **Preview host** `*.pages.dev` — `X-Robots-Tag: noindex, nofollow` via `functions/_middleware.js` (verify after deploy).
+- [x] Footer sitemap + hub phrase links to `/asia888-review`, `/deposits-withdrawals`, `/bonus-wagering`.
+
+## Phase 7+
+
+- [ ] **`SEO_CHECKLIST.md`** owner sign-off and performance pass (see phase plan).

@@ -1,0 +1,112 @@
+{
+  "clusters": [
+    {
+      "id": "fifa",
+      "slugRe": "(fifa|world-cup|golden-boot|knockout-football|group-stage|clean-sheet|underdog-value|opening-bell|xG|expected-goals)",
+      "pillarBlog": "fifa-world-cup-betting-intelligence-hub",
+      "guideHref": "/sports",
+      "guideLabel": "Asia888 sportsbook",
+      "featuredSlugs": [
+        "a-beginners-guide-to-following-the-fifa-world-cup-like-an-expert",
+        "football-betting-behaviors-commonly-practiced-by-experienced-sportsbook-users",
+        "understanding-expected-goals-xg-in-fifa-world-cup-matches"
+      ]
+    },
+    {
+      "id": "payments",
+      "slugRe": "(withdrawal|deposit|e-wallet|fpx|bank-transfer|crypto|cash-out|payout)",
+      "pillarBlog": "why-casino-withdrawals-get-delayed-and-how-to-fix-them",
+      "guideHref": "/deposits-withdrawals",
+      "guideLabel": "Deposits & withdrawals guide",
+      "featuredSlugs": [
+        "deposit-methods-on-asia888-e-wallets-bank-transfers-and-crypto-explained",
+        "choosing-the-fastest-withdrawal-method-on-asia888",
+        "best-e-wallet-options-for-online-casino-players-in-asia"
+      ]
+    },
+    {
+      "id": "bonus",
+      "slugRe": "(bonus|welcome|cashback|free-spins|turnover|wagering|promotion|vip|loyalty)",
+      "pillarBlog": "asia888-welcome-bonus-explained-how-to-claim-your-rewards",
+      "guideHref": "/bonus-wagering",
+      "guideLabel": "Bonus wagering guide",
+      "featuredSlugs": [
+        "why-most-players-misunderstand-turnover-requirements-completely",
+        "cashback-vs-deposit-bonus-which-casino-reward-is-better",
+        "hidden-bonus-opportunities-players-often-miss-on-asia888"
+      ]
+    },
+    {
+      "id": "slots",
+      "slugRe": "(slot|mega888|volatility|rtp|megaways|jackpot|pragmatic|pg-soft|joker-gaming|review)",
+      "pillarBlog": "top-high-rtp-slot-games-you-should-try-on-asia888",
+      "guideHref": "/slots",
+      "guideLabel": "Slots lobby guide",
+      "featuredSlugs": [
+        "high-volatility-vs-low-volatility-slots-which-one-fits-your-playing-style",
+        "how-slot-machines-work-understanding-rng-and-fair-play-systems",
+        "megaways-slots-explained-why-players-love-this-feature"
+      ]
+    },
+    {
+      "id": "live",
+      "slugRe": "(baccarat|blackjack|roulette|live-dealer|live-casino|dragon-tiger|sic-bo|dream-catcher|lightning)",
+      "pillarBlog": "best-live-dealer-games-available-on-asia888-platform",
+      "guideHref": "/live-casino",
+      "guideLabel": "Live casino tables",
+      "featuredSlugs": [
+        "baccarat-rules-explained-a-beginner-friendly-guide",
+        "blackjack-basics-how-live-blackjack-works-in-modern-online-casinos",
+        "comparing-live-baccarat-and-roulette-gameplay-on-asia888"
+      ]
+    },
+    {
+      "id": "sports",
+      "slugRe": "(betting|sportsbook|handicap|nba|esports|football-betting|in-play)",
+      "pillarBlog": "introduction-to-sportsbook-betting-on-asia888-for-beginners",
+      "guideHref": "/sports",
+      "guideLabel": "Sports betting hub",
+      "featuredSlugs": [
+        "football-betting-behaviors-commonly-practiced-by-experienced-sportsbook-users",
+        "why-esports-betting-continues-expanding-across-asian-online-gaming-markets",
+        "why-real-time-odds-have-changed-the-way-players-bet-on-sports"
+      ]
+    },
+    {
+      "id": "arcade",
+      "slugRe": "(fish|fishing|arcade|plinko|crash|aviator|shooting)",
+      "pillarBlog": "why-fish-shooting-games-still-dominate-asian-online-casinos",
+      "guideHref": "/",
+      "guideLabel": "Home — arcade & fishing",
+      "featuredSlugs": [
+        "why-fishing-arcade-games-are-becoming-popular-in-online-casinos",
+        "arcade-weaponry-effective-strategies-in-online-fish-shooting-games",
+        "chasing-the-max-peg-analyzing-multi-row-plinko-multipliers"
+      ]
+    },
+    {
+      "id": "asia888",
+      "slugRe": "(asia888|login|register|mobile|trust|safe|legit|mistake|first-time)",
+      "pillarBlog": "things-every-new-player-should-know-before-joining-asia888",
+      "guideHref": "/asia888-review",
+      "guideLabel": "Asia888 review (legit & licence)",
+      "featuredSlugs": [
+        "asia888-login-guide-how-to-access-your-account-without-issues",
+        "how-to-register-on-asia888-complete-step-by-step-guide-for-new-players",
+        "what-experienced-players-usually-check-before-trusting-an-online-casino"
+      ]
+    },
+    {
+      "id": "general",
+      "slugRe": ".*",
+      "pillarBlog": "first-time-playing-online-casino-essential-beginner-tips-you-must-know",
+      "guideHref": "/about",
+      "guideLabel": "About this affiliate guide",
+      "featuredSlugs": [
+        "bankroll-management-how-to-control-your-casino-budget-wisely",
+        "7-things-first-time-online-casino-players-usually-get-wrong",
+        "how-to-identify-a-safe-online-casino-before-playing-on-platforms-like-asia888"
+      ]
+    }
+  ]
+}
