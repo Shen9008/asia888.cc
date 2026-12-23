@@ -34,55 +34,90 @@
         rel="stylesheet">
     <link rel="stylesheet" href="/css/site.css?v=20261213">
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Organization",
-                "@id": "https://asia888.cc/#organization",
-                "name": "Asia888",
-                "url": "https://asia888.cc/",
-                "logo": { "@id": "https://asia888.cc/#logo" },
-                "description": "Asia888 puts slots, live tables and sports betting in one wallet for players across Southeast Asia."
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "ImageObject",
+            "@id": "https://asia888.cc/#logo",
+            "url": "https://asia888.cc/assets/icons/logo.png",
+            "contentUrl": "https://asia888.cc/assets/icons/logo.png",
+            "caption": "asia888.cc"
+        },
+        {
+            "@type": "Organization",
+            "@id": "https://asia888.cc/#organization",
+            "name": "asia888.cc — Asia888 Player Guide",
+            "alternateName": [
+                "Asia888 Player Guide",
+                "asia888.cc"
+            ],
+            "url": "https://asia888.cc/",
+            "logo": {
+                "@id": "https://asia888.cc/#logo"
             },
-            {
-                "@type": "ImageObject",
-                "@id": "https://asia888.cc/#logo",
-                "url": "https://asia888.cc/assets/icons/logo.png",
-                "contentUrl": "https://asia888.cc/assets/icons/logo.png",
-                "caption": "Asia888"
-            },
-            {
-                "@type": "WebSite",
-                "@id": "https://asia888.cc/#website",
-                "name": "Asia888",
-                "url": "https://asia888.cc/",
-                "publisher": { "@id": "https://asia888.cc/#organization" },
-                "inLanguage": "en-GB"
-            },
-            {
-                "@type": "WebPage",
-                "@id": "https://asia888.cc/terms-conditions#webpage",
-                "url": "https://asia888.cc/terms-conditions",
-                "name": "Asia888 Terms & Conditions | asia888.cc",
-                "description": "Terms and conditions for using Asia888 including eligibility, accounts, bonuses and betting rules.",
-                "isPartOf": { "@id": "https://asia888.cc/#website" },
-                "about": { "@id": "https://asia888.cc/#organization" },
-                "publisher": { "@id": "https://asia888.cc/#organization" },
-                "breadcrumb": { "@id": "https://asia888.cc/terms-conditions#breadcrumb" },
-                "inLanguage": "en-GB",
-                "dateModified": "2026-12-22"
-            },
-            {
-                "@type": "BreadcrumbList",
-                "@id": "https://asia888.cc/terms-conditions#breadcrumb",
-                "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asia888.cc/" },
-                    { "@type": "ListItem", "position": 2, "name": "Terms & Conditions", "item": "https://asia888.cc/terms-conditions" }
-                ]
+            "description": "Independent affiliate information site reviewing how the Asia888 operator presents casino, live dealer, and sportsbook products in Malaysia and Southeast Asia. Not the licensed operator."
+        },
+        {
+            "@type": "Person",
+            "@id": "https://asia888.cc/#reviewer-leonard-du",
+            "name": "Leonard Du",
+            "url": "https://asia888.cc/author/leonard-du",
+            "jobTitle": "Senior Casino Specialist & Reviewer",
+            "description": "Leonard Du is a senior casino specialist with over 8 years of experience reviewing online gambling platforms and game content across Southeast Asia.",
+            "worksFor": {
+                "@id": "https://asia888.cc/#organization"
             }
-        ]
-    }
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://asia888.cc/#website",
+            "name": "asia888.cc",
+            "alternateName": "Asia888 Player Guide",
+            "url": "https://asia888.cc/",
+            "publisher": {
+                "@id": "https://asia888.cc/#organization"
+            },
+            "inLanguage": "en-MY"
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://asia888.cc/terms-conditions#webpage",
+            "url": "https://asia888.cc/terms-conditions",
+            "name": "Guide Terms of Use | asia888.cc",
+            "description": "Terms for using this independent Asia888 information site. Operator binding rules remain inside your signed-in Asia888 account.",
+            "isPartOf": {
+                "@id": "https://asia888.cc/#website"
+            },
+            "publisher": {
+                "@id": "https://asia888.cc/#organization"
+            },
+            "inLanguage": "en-MY",
+            "dateModified": "2026-12-23",
+            "author": {
+                "@id": "https://asia888.cc/#reviewer-leonard-du"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://asia888.cc/terms-conditions#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://asia888.cc/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Guide terms",
+                    "item": "https://asia888.cc/terms-conditions"
+                }
+            ]
+        }
+    ]
+}
     </script>
 </head>
 

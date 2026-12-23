@@ -37,63 +37,90 @@
         rel="stylesheet">
     <link rel="stylesheet" href="/css/site.css?v=20261213">
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Organization",
-                "@id": "https://asia888.cc/#organization",
-                "name": "Asia888",
-                "url": "https://asia888.cc/",
-                "logo": { "@id": "https://asia888.cc/#logo" },
-                "description": "Asia888 puts slots, live tables and sports betting in one wallet for players across Southeast Asia. Licensed under ALSI-202504032-FI2 by the Government of Anjouan."
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "ImageObject",
+            "@id": "https://asia888.cc/#logo",
+            "url": "https://asia888.cc/assets/icons/logo.png",
+            "contentUrl": "https://asia888.cc/assets/icons/logo.png",
+            "caption": "asia888.cc"
+        },
+        {
+            "@type": "Organization",
+            "@id": "https://asia888.cc/#organization",
+            "name": "asia888.cc — Asia888 Player Guide",
+            "alternateName": [
+                "Asia888 Player Guide",
+                "asia888.cc"
+            ],
+            "url": "https://asia888.cc/",
+            "logo": {
+                "@id": "https://asia888.cc/#logo"
             },
-            {
-                "@type": "Person",
-                "@id": "https://asia888.cc/#reviewer-leonard-du",
-                "name": "Leonard Du",
-                "url": "https://asia888.cc/author/leonard-du",
-                "jobTitle": "Senior Casino Specialist & Reviewer"
-            },
-            {
-                "@type": "ImageObject",
-                "@id": "https://asia888.cc/#logo",
-                "url": "https://asia888.cc/assets/icons/logo.png",
-                "contentUrl": "https://asia888.cc/assets/icons/logo.png",
-                "caption": "Asia888"
-            },
-            {
-                "@type": "WebSite",
-                "@id": "https://asia888.cc/#website",
-                "name": "Asia888",
-                "url": "https://asia888.cc/",
-                "publisher": { "@id": "https://asia888.cc/#organization" },
-                "inLanguage": "en-GB"
-            },
-            {
-                "@type": "WebPage",
-                "@id": "https://asia888.cc/sports#webpage",
-                "url": "https://asia888.cc/sports",
-                "name": "Asia888 Sports Betting | Football, Esports & Odds – asia888.cc",
-                "description": "Sports betting at Asia888: football, Asian handicap, live odds and regional leagues with Malay, HK and decimal formats.",
-                "isPartOf": { "@id": "https://asia888.cc/#website" },
-                "about": { "@id": "https://asia888.cc/#organization" },
-                "publisher": { "@id": "https://asia888.cc/#organization" },
-                "breadcrumb": { "@id": "https://asia888.cc/sports#breadcrumb" },
-                "inLanguage": "en-MY",
-                "dateModified": "2026-12-22",
-                "author": { "@id": "https://asia888.cc/#reviewer-leonard-du" }
-            },
-            {
-                "@type": "BreadcrumbList",
-                "@id": "https://asia888.cc/sports#breadcrumb",
-                "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asia888.cc/" },
-                    { "@type": "ListItem", "position": 2, "name": "Asia888 Sports Betting", "item": "https://asia888.cc/sports" }
-                ]
+            "description": "Independent affiliate information site reviewing how the Asia888 operator presents casino, live dealer, and sportsbook products in Malaysia and Southeast Asia. Not the licensed operator."
+        },
+        {
+            "@type": "Person",
+            "@id": "https://asia888.cc/#reviewer-leonard-du",
+            "name": "Leonard Du",
+            "url": "https://asia888.cc/author/leonard-du",
+            "jobTitle": "Senior Casino Specialist & Reviewer",
+            "description": "Leonard Du is a senior casino specialist with over 8 years of experience reviewing online gambling platforms and game content across Southeast Asia.",
+            "worksFor": {
+                "@id": "https://asia888.cc/#organization"
             }
-        ]
-    }
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://asia888.cc/#website",
+            "name": "asia888.cc",
+            "alternateName": "Asia888 Player Guide",
+            "url": "https://asia888.cc/",
+            "publisher": {
+                "@id": "https://asia888.cc/#organization"
+            },
+            "inLanguage": "en-MY"
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://asia888.cc/sports#webpage",
+            "url": "https://asia888.cc/sports",
+            "name": "Asia888 Sportsbook Guide | 38+ Sports Markets",
+            "description": "Independent Asia888 sportsbook overview: in-play markets, handicaps, 38+ sports cited. 18+ only—confirm odds and rules on the operator slip.",
+            "isPartOf": {
+                "@id": "https://asia888.cc/#website"
+            },
+            "publisher": {
+                "@id": "https://asia888.cc/#organization"
+            },
+            "inLanguage": "en-MY",
+            "dateModified": "2026-12-23",
+            "author": {
+                "@id": "https://asia888.cc/#reviewer-leonard-du"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://asia888.cc/sports#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://asia888.cc/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Sportsbook guide",
+                    "item": "https://asia888.cc/sports"
+                }
+            ]
+        }
+    ]
+}
     </script>
 </head>
 

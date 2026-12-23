@@ -31,40 +31,90 @@
         rel="stylesheet">
     <link rel="stylesheet" href="/css/site.css?v=20261213">
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "Organization",
-                "@id": "https://asia888.cc/#organization",
-                "name": "Asia888",
-                "url": "https://asia888.cc/"
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "ImageObject",
+            "@id": "https://asia888.cc/#logo",
+            "url": "https://asia888.cc/assets/icons/logo.png",
+            "contentUrl": "https://asia888.cc/assets/icons/logo.png",
+            "caption": "asia888.cc"
+        },
+        {
+            "@type": "Organization",
+            "@id": "https://asia888.cc/#organization",
+            "name": "asia888.cc — Asia888 Player Guide",
+            "alternateName": [
+                "Asia888 Player Guide",
+                "asia888.cc"
+            ],
+            "url": "https://asia888.cc/",
+            "logo": {
+                "@id": "https://asia888.cc/#logo"
             },
-            {
-                "@type": "WebSite",
-                "@id": "https://asia888.cc/#website",
-                "name": "Asia888",
-                "url": "https://asia888.cc/",
-                "publisher": { "@id": "https://asia888.cc/#organization" }
-            },
-            {
-                "@type": "Blog",
-                "@id": "https://asia888.cc/blog/#blog",
-                "name": "Asia888 Blog",
-                "url": "https://asia888.cc/blog/",
-                "publisher": { "@id": "https://asia888.cc/#organization" },
-                "inLanguage": "en-GB"
-            },
-            {
-                "@type": "BreadcrumbList",
-                "@id": "https://asia888.cc/blog/#breadcrumb",
-                "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://asia888.cc/" },
-                    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://asia888.cc/blog/" }
-                ]
+            "description": "Independent affiliate information site reviewing how the Asia888 operator presents casino, live dealer, and sportsbook products in Malaysia and Southeast Asia. Not the licensed operator."
+        },
+        {
+            "@type": "Person",
+            "@id": "https://asia888.cc/#reviewer-leonard-du",
+            "name": "Leonard Du",
+            "url": "https://asia888.cc/author/leonard-du",
+            "jobTitle": "Senior Casino Specialist & Reviewer",
+            "description": "Leonard Du is a senior casino specialist with over 8 years of experience reviewing online gambling platforms and game content across Southeast Asia.",
+            "worksFor": {
+                "@id": "https://asia888.cc/#organization"
             }
-        ]
-    }
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://asia888.cc/#website",
+            "name": "asia888.cc",
+            "alternateName": "Asia888 Player Guide",
+            "url": "https://asia888.cc/",
+            "publisher": {
+                "@id": "https://asia888.cc/#organization"
+            },
+            "inLanguage": "en-MY"
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://asia888.cc/blog/#webpage",
+            "url": "https://asia888.cc/blog/",
+            "name": "Asia888 Review 2026 | Independent Casino & Sports Guide",
+            "description": "Independent Asia888 review for MY & SEA: 3,000+ games cited, RM20 deposits, welcome bonus terms, licence line. Affiliate links to operator—not the casino.",
+            "isPartOf": {
+                "@id": "https://asia888.cc/#website"
+            },
+            "publisher": {
+                "@id": "https://asia888.cc/#organization"
+            },
+            "inLanguage": "en-MY",
+            "dateModified": "2026-12-23",
+            "author": {
+                "@id": "https://asia888.cc/#reviewer-leonard-du"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": "https://asia888.cc/blog/#breadcrumb",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://asia888.cc/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Blog",
+                    "item": "https://asia888.cc/blog/"
+                }
+            ]
+        }
+    ]
+}
     </script>
 </head>
 

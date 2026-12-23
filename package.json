@@ -25,6 +25,7 @@
     "build:webp": "node scripts/convert-assets-webp.mjs",
     "sync:images": "node scripts/sync-from-images-folder.mjs",
     "sitemap": "node -e \"require('./scripts/lib/generate-sitemap.js').generateSitemap()\"",
+    "seo:schema": "node scripts/seo-phase4-schema.js",
     "indexnow": "node scripts/indexnow-submit.js"
   },
   "devDependencies": {

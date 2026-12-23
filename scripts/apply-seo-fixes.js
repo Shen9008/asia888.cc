@@ -182,6 +182,7 @@ function applySeoFixes() {
 
   const injected = injectPartials();
   require('./seo-phase3-onpage.js').runPhase3Onpage();
+  require('./seo-phase4-schema.js').runPhase4Schema();
 
   const sitemap = generateSitemap();
   console.log('sitemap urls', sitemap.urlCount);

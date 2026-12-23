@@ -9,6 +9,7 @@ const { injectInternalLinks } = require('./inject-internal-links.js');
 const { injectSiteHubLinks, injectAuthorityLinks } = require('./site-linking.js');
 const { buildRelatedPostsHtml, buildSidebarRecentHtml } = require('./build-blog-aside-html.js');
 const { injectInto } = require('./inject-partials.js');
+const { buildArticleGraph, injectJsonLd, parseMeta } = require('./schema-jsonld.js');
 
 const ROOT = path.resolve(__dirname, '../..');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts/templates/article.template.html');
@@ -220,7 +221,9 @@ function renderArticle(normalized, opts = {}) {
   fs.mkdirSync(outDir, { recursive: true });
   const header = fs.readFileSync(path.join(ROOT, 'partials/header.html'), 'utf8');
   const footer = fs.readFileSync(path.join(ROOT, 'partials/footer.html'), 'utf8');
-  fs.writeFileSync(outPath, injectInto(template, header, footer), 'utf8');
+  let finalHtml = injectInto(template, header, footer);
+  finalHtml = injectJsonLd(finalHtml, buildArticleGraph(finalHtml, parseMeta(finalHtml)));
+  fs.writeFileSync(outPath, finalHtml, 'utf8');
 
   return outPath;
 }
