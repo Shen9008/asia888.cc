@@ -1,0 +1,36 @@
+{
+  "defaultDocs": {
+    "label": "Provider catalogue",
+    "url": "https://www.itechlabs.com/"
+  },
+  "rules": [
+    {
+      "match": "gates-of-olympus|sweet-bonanza|sugar-rush|starlight|big-bass|wolf-gold|pragmatic",
+      "provider": "Pragmatic Play",
+      "url": "https://www.pragmaticplay.com/en/games/"
+    },
+    {
+      "match": "mahjong-ways|lucky-neko|pg-soft|pg soft|treasures-of-aztec|candy-burst",
+      "provider": "PG Soft",
+      "url": "https://www.pgsoft.com/"
+    },
+    {
+      "match": "starburst|gonzo|netent|dead-or-alive",
+      "provider": "NetEnt",
+      "url": "https://www.netent.com/en/game-catalogue/"
+    },
+    {
+      "match": "lightning-roulette|lightning-baccarat|infinite-blackjack|dream-catcher|mega-wheel|crazy-time|evolution|live-blackjack|speed-baccarat|prestige-roulette|dragon-tiger-live|rapid-fire-baccarat|sexy-baccarat",
+      "provider": "Evolution",
+      "url": "https://www.evolution.com/games/"
+    },
+    {
+      "match": "mega888|great88|steam-tower|jin-qian-wa|silent-run",
+      "provider": "Mega888 / regional APK slots",
+      "url": "https://www.itechlabs.com/"
+    }
+  ],
+  "deskResearchLine": "Desk research only: we matched this article to public provider catalogues and in-lobby labels described on Asia888—we did not commission independent lab tests or timed cashout trials for this review.",
+  "prosConsTemplate": "<ul><li><strong>Pros:</strong> Mechanics and feature names are documented in the provider’s public materials; check the in-game help file on the operator lobby for the build you play.</li><li><strong>Cons:</strong> RTP caps, volatility labels, and max-win figures can differ by market and game version—never rely on third-party lists alone.</li></ul>",
+  "mechanicsTemplate": "Open the provider link in the summary table, then compare feature names (free spins, multipliers, bonus buy if offered) with the help/paytable screen inside the game client."
+}

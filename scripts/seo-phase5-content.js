@@ -3,6 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const { loadSiteStats } = require('./lib/site-stats.js');
+const { buildReviewSummaryBlock } = require('./lib/review-summary-fill.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/content-phase5.json'), 'utf8'));
@@ -41,36 +42,13 @@ function applyMergeNoindex(html, slug) {
   return h;
 }
 
-function reviewSummaryBlock(title) {
-  return `<div class="article-guide-summary" role="region" aria-label="Review summary">
-              <p class="article-guide-summary__lede"><strong>Summary:</strong> Independent overview of <em>${title.replace(/"/g, '')}</em> as offered on platforms such as Asia888—we describe features from public game info, not operator-exclusive testing unless noted below.</p>
-              <table class="article-guide-summary__table">
-                <caption class="visually-hidden">Key facts (confirm in-game)</caption>
-                <tbody>
-                  <tr><th scope="row">Provider docs</th><td>[TODO: Link to official game rules / paytable source.]</td></tr>
-                  <tr><th scope="row">RTP / max win</th><td>Confirm in the in-game help file—do not rely on third-party lists alone.</td></tr>
-                  <tr><th scope="row">Volatility</th><td>See provider labelling in the game lobby.</td></tr>
-                  <tr><th scope="row">Last checked</th><td>${stats.lastCheckedDisplay}</td></tr>
-                </tbody>
-              </table>
-              <h2>Pros and cons</h2>
-              <p>[TODO: Editor pros/cons bullets tied to visible game mechanics.]</p>
-              <h2>How it plays</h2>
-              <p>[TODO: Short mechanics summary from provider documentation.]</p>
-              <h2>What we tested</h2>
-              <p>[TODO: Describe real play-testing on Asia888 or mark as desk research only.]</p>
-              <h2>FAQ</h2>
-              <p>[TODO: 2–3 FAQs from on-page headings below.]</p>
-            </div>`;
-}
-
 function injectReviewSummary(html, slug) {
   if (!new RegExp(CFG.reviewSlugRe, 'i').test(slug)) return html;
   if (html.includes('article-guide-summary')) return html;
   const title =
     (html.match(/<h1[^>]*id="blog-article-title"[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || slug;
   const clean = title.replace(/<[^>]+>/g, '').trim();
-  const block = reviewSummaryBlock(clean);
+  const block = buildReviewSummaryBlock(slug, clean, stats, html);
   if (html.includes('class="blog-toc"')) {
     return html.replace(/(\s*<nav class="blog-toc")/i, `\n            ${block}\n$1`);
   }

@@ -28,6 +28,7 @@
     "seo:schema": "node scripts/seo-phase4-schema.js",
     "seo:phase6": "node scripts/seo-phase6-crawl.js",
     "seo:phase7": "node scripts/seo-phase7-perf.js",
+    "seo:fill-todos": "node scripts/fill-seo-todos.js",
     "indexnow": "node scripts/indexnow-submit.js"
   },
   "devDependencies": {

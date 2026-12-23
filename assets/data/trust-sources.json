@@ -1,0 +1,35 @@
+{
+  "licence": {
+    "id": "ALSI-202504032-FI2",
+    "jurisdiction": "Anjouan Gaming Authority",
+    "holderNamePublicRegister": "Mettlemind Tech Ltd",
+    "verifyToolUrl": "https://anjouangaming.com/public-register/verify-a-licence/",
+    "registerUrl": "https://anjouangaming.com/license-register/",
+    "registerNote": "The public register lists the licence holder and authorised operator domains. Match the exact URL you sign in on—asia888.cc is this independent guide, not the register entry.",
+    "excludedTerritories": "Australia, Comoros, France, Netherlands, Spain, United Kingdom, and United States (per Anjouan licence validation pages for this licence line)."
+  },
+  "labs": {
+    "itechlabsUrl": "https://www.itechlabs.com/",
+    "itechlabsServicesUrl": "https://www.itechlabs.com/testing-rng-certification/",
+    "ecograUrl": "https://ecogra.org/",
+    "ecograTestingUrl": "https://ecogra.org/who-we-are/what-we-do/testing-and-certification/",
+    "note": "Operator copy on Asia888 cites these laboratories. Game-specific certificates, if published, appear on the operator site you use—we link to the labs’ public programmes here."
+  },
+  "publisher": {
+    "siteName": "asia888.cc — Asia888 Player Guide",
+    "contactEmail": "editorial@asia888.cc",
+    "responseTime": "3–5 business days (Malaysia time) for editorial mail",
+    "postalAddress": "No postal address is published for this editorial site; use email.",
+    "phone": "No editorial phone line is published.",
+    "marketsCopy": "Content is written for adults in Malaysia and wider Southeast Asia. The Anjouan licence line we repeat lists excluded territories including Australia, the UK, and the US—do not use the operator product from those jurisdictions. Online gambling may be restricted or illegal in your location; you are responsible for local rules."
+  },
+  "operatorRg": {
+    "instructions": "Deposit limits, cool-offs, and self-exclusion are set on the signed-in Asia888 account (promotions or profile/settings)—not through asia888.cc. Use in-platform live chat after login for the current responsible-gambling menu.",
+    "affiliateEntryNote": "Our labelled affiliate buttons open the operator site; safer-play tools live inside that product."
+  },
+  "payments": {
+    "fpx": "FPX-style online banking and bank transfer—available banks and labels are shown only in the signed-in deposit screen (we do not maintain a live bank list on this guide).",
+    "ewallets": "Regional e-wallets and QR labels commonly cited on this site include Touch ’n Go, GrabPay, Boost, and DuitNow-style options—confirm which icons appear in your cashier before you pay.",
+    "crypto": "Cryptocurrency (often USDT on TRC20) appears in some Asia888 marketing and blog copy; networks and minima change—confirm the exact asset and chain in the live deposit form before sending funds."
+  }
+}

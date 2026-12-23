@@ -187,6 +187,7 @@ function applySeoFixes() {
   require('./seo-phase3-onpage.js').runPhase3Onpage();
   require('./seo-phase4-schema.js').runPhase4Schema();
   require('./seo-phase5-content.js').runPhase5Content();
+  require('./fill-seo-todos.js').run();
   require('./seo-phase6-crawl.js').runPhase6Crawl();
   require('./seo-phase4-schema.js').runPhase4Schema();
   require('./seo-phase7-perf.js').runPhase7Perf();

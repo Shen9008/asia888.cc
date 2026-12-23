@@ -5,7 +5,7 @@ Generated: 2026-12-23. **Informational only** — re-run `node scripts/seo-phase
 ## Build
 
 - Bundled CSS: `css/site.css` (query `?v=20261223`)
-- HTML files patched: **210** / 210
+- HTML files patched: **0** / 210
 - Google Fonts: non-blocking `media=print` + `onload` pattern
 - Scripts: root-relative `/js/*`, `defer` on external script tags
 
