@@ -180,10 +180,12 @@ function applySeoFixes() {
   }
   console.log('html changed', changed);
 
+  const injected = injectPartials();
+  require('./seo-phase3-onpage.js').runPhase3Onpage();
+
   const sitemap = generateSitemap();
   console.log('sitemap urls', sitemap.urlCount);
 
-  const injected = injectPartials();
   return { htmlChanged: changed, injected };
 }
 

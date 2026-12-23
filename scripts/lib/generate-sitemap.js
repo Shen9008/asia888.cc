@@ -12,25 +12,50 @@ const SITEMAPS_DIR = path.join(ROOT, 'sitemaps');
 const PAGES_SITEMAP = path.join(SITEMAPS_DIR, 'pages.xml');
 const BLOG_SITEMAP = path.join(SITEMAPS_DIR, 'blog.xml');
 const BLOGS_JSON_PATH = path.join(ROOT, 'assets/data/blogs.json');
+const STATS_PATH = path.join(ROOT, 'assets/data/site-stats.json');
 
 const SITE = (process.env.SITE_BASE_URL || 'https://asia888.cc').replace(/\/$/, '');
-const TODAY = new Date().toISOString().slice(0, 10);
 
-const STATIC_PAGES = [
-  { loc: `${SITE}/`, changefreq: 'weekly', priority: '1', lastmod: TODAY },
-  { loc: `${SITE}/slots`, changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
-  { loc: `${SITE}/live-casino`, changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
-  { loc: `${SITE}/sports`, changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
-  { loc: `${SITE}/promotions`, changefreq: 'weekly', priority: '0.85', lastmod: TODAY },
-  { loc: `${SITE}/faq`, changefreq: 'monthly', priority: '0.8', lastmod: TODAY },
-  { loc: `${SITE}/about`, changefreq: 'monthly', priority: '0.7', lastmod: TODAY },
-  { loc: `${SITE}/contact`, changefreq: 'yearly', priority: '0.5', lastmod: TODAY },
-  { loc: `${SITE}/responsible-gambling`, changefreq: 'yearly', priority: '0.55', lastmod: TODAY },
-  { loc: `${SITE}/author/leonard-du`, changefreq: 'monthly', priority: '0.6', lastmod: TODAY },
-  { loc: `${SITE}/terms-conditions`, changefreq: 'yearly', priority: '0.4', lastmod: TODAY },
-  { loc: `${SITE}/privacy-policy`, changefreq: 'yearly', priority: '0.4', lastmod: TODAY },
-  { loc: `${SITE}/blog/`, changefreq: 'weekly', priority: '0.75', lastmod: TODAY },
-];
+function loadStatsLastmod() {
+  try {
+    return JSON.parse(fs.readFileSync(STATS_PATH, 'utf8')).lastReviewedIso;
+  } catch {
+    return new Date().toISOString().slice(0, 10);
+  }
+}
+
+function fileLastmod(relativeHtml) {
+  const p = path.join(ROOT, relativeHtml);
+  if (fs.existsSync(p)) {
+    return fs.statSync(p).mtime.toISOString().slice(0, 10);
+  }
+  return loadStatsLastmod();
+}
+
+function buildStaticPages() {
+  const fallback = loadStatsLastmod();
+  const rows = [
+    { loc: `${SITE}/`, file: 'index.html', changefreq: 'weekly', priority: '1' },
+    { loc: `${SITE}/slots`, file: 'slots.html', changefreq: 'weekly', priority: '0.9' },
+    { loc: `${SITE}/live-casino`, file: 'live-casino.html', changefreq: 'weekly', priority: '0.9' },
+    { loc: `${SITE}/sports`, file: 'sports.html', changefreq: 'weekly', priority: '0.9' },
+    { loc: `${SITE}/promotions`, file: 'promotions.html', changefreq: 'weekly', priority: '0.85' },
+    { loc: `${SITE}/faq`, file: 'faq.html', changefreq: 'monthly', priority: '0.8' },
+    { loc: `${SITE}/about`, file: 'about.html', changefreq: 'monthly', priority: '0.7' },
+    { loc: `${SITE}/contact`, file: 'contact.html', changefreq: 'yearly', priority: '0.5' },
+    { loc: `${SITE}/responsible-gambling`, file: 'responsible-gambling.html', changefreq: 'yearly', priority: '0.55' },
+    { loc: `${SITE}/author/leonard-du`, file: 'author/leonard-du.html', changefreq: 'monthly', priority: '0.6' },
+    { loc: `${SITE}/terms-conditions`, file: 'terms-conditions.html', changefreq: 'yearly', priority: '0.4' },
+    { loc: `${SITE}/privacy-policy`, file: 'privacy-policy.html', changefreq: 'yearly', priority: '0.4' },
+    { loc: `${SITE}/blog/`, file: 'blog/index.html', changefreq: 'weekly', priority: '0.75' },
+  ];
+  return rows.map((r) => ({
+    loc: r.loc,
+    changefreq: r.changefreq,
+    priority: r.priority,
+    lastmod: fileLastmod(r.file) || fallback,
+  }));
+}
 
 function blogBaseUrl() {
   const origin = new URL(`${SITE}/`);
@@ -115,6 +140,7 @@ function generateSitemap(opts = {}) {
       priority: '0.7',
     }));
 
+  const STATIC_PAGES = buildStaticPages();
   const allEntries = [...STATIC_PAGES, ...blogEntries];
 
   fs.mkdirSync(SITEMAPS_DIR, { recursive: true });
@@ -124,7 +150,7 @@ function generateSitemap(opts = {}) {
   fs.writeFileSync(BLOG_SITEMAP, renderUrlset(blogEntries), 'utf8');
   fs.writeFileSync(
     SITEMAP_INDEX,
-    renderIndex({ pages: TODAY, blog: latestBlogDate(blogs) }),
+    renderIndex({ pages: loadStatsLastmod(), blog: latestBlogDate(blogs) }),
     'utf8',
   );
 

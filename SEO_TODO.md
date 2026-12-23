@@ -19,6 +19,11 @@ Placeholders and approvals tracked across SEO phases. Do not treat bracketed ite
 - [ ] **Monitored phone number** for guide editorial enquiries, if any (`/contact`).
 - [ ] **Additional authors/editors** and verifiable credentials for Leonard Du or team (`/about#team`, `/author/leonard-du`).
 
+## Site-wide stats (`assets/data/site-stats.json`)
+
+- [ ] **Owner confirm** lobby counts (3,000+ total / 2,600+ slots / 160+ live / 38+ sports / 550+ leagues / 50+ studios), RM20 & RM50 cashier minima, and welcome bonus caps match the live operator cashier.
+- [ ] **USD approximate** conversion date and amount for RM3,500 cap—update `welcomeBonusUsdApproxLabel` when operator FX changes.
+
 ## Operator product (guide must not invent)
 
 - [ ] **Stable URL for Asia888 responsible-gambling / self-exclusion help** in operator cashier (`/responsible-gambling`).
