@@ -45,6 +45,9 @@ Placeholders and approvals tracked across SEO phases. Do not treat bracketed ite
 - [x] **Preview host** `*.pages.dev` — `X-Robots-Tag: noindex, nofollow` via `functions/_middleware.js` (verify after deploy).
 - [x] Footer sitemap + hub phrase links to `/asia888-review`, `/deposits-withdrawals`, `/bonus-wagering`.
 
-## Phase 7+
+## Phase 7 — performance & validation (implemented)
 
-- [ ] **`SEO_CHECKLIST.md`** owner sign-off and performance pass (see phase plan).
+- [x] **`SEO_CHECKLIST.md`** — post-deploy validation steps.
+- [x] **`scripts/seo-phase7-perf.js`** — async Google Fonts, `/js` path normalisation, CSS cache bump, `SEO_PERF_REPORT.md`.
+- [x] **`_headers`** cache hints for `/css/*`, `/js/*`, `/assets/*`.
+- [ ] Owner **sign-off row** in `SEO_CHECKLIST.md` after first production checklist run.

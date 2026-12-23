@@ -23,3 +23,12 @@
 
 /llms.txt
   Content-Type: text/plain; charset=utf-8
+
+/css/*
+  Cache-Control: public, max-age=86400, s-maxage=604800
+
+/js/*
+  Cache-Control: public, max-age=86400, s-maxage=604800
+
+/assets/*
+  Cache-Control: public, max-age=604800, immutable

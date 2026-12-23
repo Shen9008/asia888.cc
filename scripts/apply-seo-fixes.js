@@ -7,7 +7,7 @@ const { bundleCss } = require('./lib/bundle-css.js');
 const { generateSitemap } = require('./lib/generate-sitemap.js');
 
 const ROOT = path.resolve(__dirname, '..');
-const CSS_HREF = '/css/site.css?v=20261213';
+const CSS_HREF = '/css/site.css?v=20261223';
 const BYLINE =
   '        <p class="page-byline">Reviewed by <a href="/author/leonard-du">Leonard Du</a>, Senior Casino Specialist. Last reviewed December 2026. <a href="/about#affiliate">Affiliate disclosure</a>.</p>';
 
@@ -189,6 +189,7 @@ function applySeoFixes() {
   require('./seo-phase5-content.js').runPhase5Content();
   require('./seo-phase6-crawl.js').runPhase6Crawl();
   require('./seo-phase4-schema.js').runPhase4Schema();
+  require('./seo-phase7-perf.js').runPhase7Perf();
 
   const sitemap = generateSitemap();
   console.log('sitemap urls', sitemap.urlCount);
