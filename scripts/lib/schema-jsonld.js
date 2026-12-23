@@ -359,6 +359,9 @@ const HUB_BREADCRUMB = {
   'terms-conditions.html': 'Guide terms',
   'privacy-policy.html': 'Privacy policy',
   'blog/index.html': 'Blog',
+  'asia888-review.html': 'Asia888 review',
+  'deposits-withdrawals.html': 'Deposits & withdrawals',
+  'bonus-wagering.html': 'Bonus wagering',
 };
 
 function fileLastmodIso(filePath) {

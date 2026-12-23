@@ -1,0 +1,14 @@
+{
+  "mergeCanonical": {
+    "common-reasons-casino-withdrawal-requests-sometimes-face-delays": "why-casino-withdrawals-get-delayed-and-how-to-fix-them",
+    "common-reasons-casino-withdrawals-may-take-longer-than-expected": "why-casino-withdrawals-get-delayed-and-how-to-fix-them",
+    "football-betting-habits-that-experienced-sportsbook-users-often-practice": "football-betting-behaviors-commonly-practiced-by-experienced-sportsbook-users"
+  },
+  "strategySlugRe": "(strategy|handicap|staking|martingale|prop-bet|cash-out|knockout|in-play-betting|betting-system|opening-bell|underdog-value|mix-parlay|nba-betting|world-cup-betting)",
+  "reviewSlugRe": "(review|slot-breakdown)",
+  "pillars": {
+    "withdrawalDelays": "why-casino-withdrawals-get-delayed-and-how-to-fix-them",
+    "footballHabits": "football-betting-behaviors-commonly-practiced-by-experienced-sportsbook-users",
+    "fifaHub": "fifa-world-cup-betting-intelligence-hub"
+  }
+}

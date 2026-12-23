@@ -64,6 +64,21 @@ const HUB_META = {
     description:
       'How asia888.cc may handle email or analytics for this guide. Operator account privacy is governed on the live Asia888 product.',
   },
+  'asia888-review.html': {
+    title: 'Asia888 Review 2026 | Is It Legit? Guide',
+    description:
+      'Independent Asia888 review and legit checks: Anjouan licence line, verify steps, RM payments, welcome bonus summary. Affiliate guide only.',
+  },
+  'deposits-withdrawals.html': {
+    title: 'Asia888 Deposits & Withdrawals | MYR Guide',
+    description:
+      'FPX, e-wallets, RM20 deposit and RM50 withdrawal copy as cited for Asia888. Confirm every limit in the live operator cashier.',
+  },
+  'bonus-wagering.html': {
+    title: 'Asia888 Bonus Wagering Guide | 30× Example',
+    description:
+      'Turnover rules for the cited Asia888 welcome offer—120% to RM3,500, 30×, 21 days. Illustrative math only; confirm live promo text.',
+  },
   'author/leonard-du.html': {
     title: 'Leonard Du | Asia888 Guide Reviewer',
     description:

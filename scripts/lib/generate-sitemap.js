@@ -13,6 +13,16 @@ const PAGES_SITEMAP = path.join(SITEMAPS_DIR, 'pages.xml');
 const BLOG_SITEMAP = path.join(SITEMAPS_DIR, 'blog.xml');
 const BLOGS_JSON_PATH = path.join(ROOT, 'assets/data/blogs.json');
 const STATS_PATH = path.join(ROOT, 'assets/data/site-stats.json');
+const PHASE5_PATH = path.join(ROOT, 'assets/data/content-phase5.json');
+
+function mergedSlugExclusions() {
+  try {
+    const cfg = JSON.parse(fs.readFileSync(PHASE5_PATH, 'utf8'));
+    return new Set(Object.keys(cfg.mergeCanonical || {}));
+  } catch {
+    return new Set();
+  }
+}
 
 const SITE = (process.env.SITE_BASE_URL || 'https://asia888.cc').replace(/\/$/, '');
 
@@ -44,6 +54,9 @@ function buildStaticPages() {
     { loc: `${SITE}/about`, file: 'about.html', changefreq: 'monthly', priority: '0.7' },
     { loc: `${SITE}/contact`, file: 'contact.html', changefreq: 'yearly', priority: '0.5' },
     { loc: `${SITE}/responsible-gambling`, file: 'responsible-gambling.html', changefreq: 'yearly', priority: '0.55' },
+    { loc: `${SITE}/asia888-review`, file: 'asia888-review.html', changefreq: 'monthly', priority: '0.85' },
+    { loc: `${SITE}/deposits-withdrawals`, file: 'deposits-withdrawals.html', changefreq: 'monthly', priority: '0.8' },
+    { loc: `${SITE}/bonus-wagering`, file: 'bonus-wagering.html', changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE}/author/leonard-du`, file: 'author/leonard-du.html', changefreq: 'monthly', priority: '0.6' },
     { loc: `${SITE}/terms-conditions`, file: 'terms-conditions.html', changefreq: 'yearly', priority: '0.4' },
     { loc: `${SITE}/privacy-policy`, file: 'privacy-policy.html', changefreq: 'yearly', priority: '0.4' },
@@ -131,8 +144,9 @@ function generateSitemap(opts = {}) {
   if (!Array.isArray(blogs)) blogs = [];
 
   const base = blogBaseUrl();
+  const excludeSlugs = mergedSlugExclusions();
   const blogEntries = blogs
-    .filter((b) => b && b.slug)
+    .filter((b) => b && b.slug && !excludeSlugs.has(b.slug))
     .map((b) => ({
       loc: `${base}${b.slug}/`,
       lastmod: (b.published_date || b.synced_at?.slice(0, 10) || '2025-01-01').slice(0, 10),

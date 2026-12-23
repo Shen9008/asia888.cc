@@ -2123,6 +2123,65 @@ a.footer__logo:hover {
     padding: 0 1.25rem;
 }
 
+.article-guide-summary__table {
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.article-guide-summary__table th,
+.article-guide-summary__table td {
+    border: 1px solid var(--border-default);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-guide-summary__table th {
+    width: 32%;
+    background: rgba(15, 23, 42, 0.5);
+}
+
+.article-guide-summary__lede {
+    margin: 0 0 0.75rem;
+}
+
+.article-merge-notice,
+.article-strategy-caveat {
+    margin: 0 0 1.25rem;
+    padding: 0.85rem 1rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-default);
+    background: var(--bg-card);
+}
+
+.article-strategy-caveat {
+    border-left: 3px solid rgba(212, 175, 55, 0.55);
+}
+
+.article-merge-notice {
+    border-left: 3px solid rgba(94, 234, 212, 0.4);
+}
+
+.fifa-pillar-hub ul {
+    margin: 0.5rem 0 1rem 1.25rem;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 .article-rg-notice p {
     margin: 0;
     padding: 0.85rem 1rem;

@@ -28,11 +28,15 @@ Placeholders and approvals tracked across SEO phases. Do not treat bracketed ite
 
 - [ ] **Stable URL for Asia888 responsible-gambling / self-exclusion help** in operator cashier (`/responsible-gambling`).
 
-## Phase 1 audit — content actions (awaiting approval)
+## Phase 5 content (implemented — verify after deploy)
 
-- [ ] Merge withdrawal-delay posts into one pillar (see `SEO_AUDIT.md`).
-- [ ] Merge duplicate football-betting habits posts.
-- [ ] noindex / rewrite candidates from blog cluster tables — owner pick per row.
+- [x] **301 redirects** (see `_redirects`) from 3 near-duplicate posts to pillar URLs; duplicate HTML kept with `noindex` + merge notice.
+- [x] **Pillar guides:** `/asia888-review`, `/deposits-withdrawals`, `/bonus-wagering` (outlines + TODOs).
+- [x] **Slot/game reviews:** summary table + TODO blocks injected on `*review*` / `slot-breakdown` posts.
+- [x] **Strategy posts:** house-edge caveat injected on matched slugs.
+- [ ] **Translate** top pages (MY/ZH) — owner confirmation required.
+- [ ] Fill **[TODO]** rows in review summary tables (provider links, pros/cons, testing notes).
+- [ ] **Mega888 / PG Soft series** provider hub merges — not executed (audit: keep/rewrite only).
 
 ## Phase 6+
 

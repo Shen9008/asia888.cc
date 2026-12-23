@@ -12,7 +12,7 @@ const BYLINE =
   '        <p class="page-byline">Reviewed by <a href="/author/leonard-du">Leonard Du</a>, Senior Casino Specialist. Last reviewed December 2026. <a href="/about#affiliate">Affiliate disclosure</a>.</p>';
 
 const URL_PAGES =
-  'slots|live-casino|sports|promotions|faq|terms-conditions|privacy-policy|about|contact|responsible-gambling';
+  'slots|live-casino|sports|promotions|faq|terms-conditions|privacy-policy|about|contact|responsible-gambling|asia888-review|deposits-withdrawals|bonus-wagering';
 
 const PRELOAD_BY_FILE = {
   'slots.html': '/assets/img/banners/slots.webp',
@@ -25,6 +25,9 @@ const PRELOAD_BY_FILE = {
   'privacy-policy.html': '/assets/img/banners/faq.webp',
   'contact.html': '/assets/img/banners/faq.webp',
   'responsible-gambling.html': '/assets/img/banners/faq.webp',
+  'asia888-review.html': '/assets/img/banners/faq.webp',
+  'deposits-withdrawals.html': '/assets/img/banners/faq.webp',
+  'bonus-wagering.html': '/assets/img/banners/promo.webp',
   '404.html': '/assets/img/banners/faq.webp',
 };
 
@@ -182,6 +185,8 @@ function applySeoFixes() {
 
   const injected = injectPartials();
   require('./seo-phase3-onpage.js').runPhase3Onpage();
+  require('./seo-phase4-schema.js').runPhase4Schema();
+  require('./seo-phase5-content.js').runPhase5Content();
   require('./seo-phase4-schema.js').runPhase4Schema();
 
   const sitemap = generateSitemap();
